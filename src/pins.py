@@ -99,6 +99,15 @@ P9=[
 ("Stundensatz-Rechner","Was musst du pro Stunde verlangen?","Excel-Vorlage für Selbstständige","img/stundensatz-01.jpg|fit","stundensatz.html#funktionen","Excel-Vorlagen für Selbstständige","",""),
 ("Die Stundensatz-Formel","Umsatzziel ÷ abrechenbare Stunden","Mit Steuern, Versicherungen und Puffer","formel","stundensatz-berechnen.html#formel","Selbstständig: Preise & Geld","",""),
 ]
+P10=[
+("Fahrtkosten absetzen 2026","Welcher Satz gilt für welche Fahrt?","Für Selbstständige mit Privatauto","fkwege","fahrtkosten-absetzen-selbststaendige.html#ueberblick","Selbstständig: Preise & Geld","",""),
+("Anlagenverzeichnis & AfA-Rechner","Das steckt in der Excel-Vorlage","GWG, Sammelposten, Computer, monatsgenaue AfA","img/afa-03.jpg|fit","afa.html#inhalt","Excel-Vorlagen für Selbstständige","",""),
+("Nur Homeoffice, kein Büro?","Jede Fahrt zu wechselnden Kunden: 0,30&nbsp;€ je km","Hin- und Rückweg zählen – das Arbeitszimmer ist keine Betriebsstätte","homekm","fahrtkosten-absetzen-selbststaendige.html#betriebsstaette","Kleinunternehmer Tipps","",""),
+("Dezember-Check: Umsatz 2026","Wie viel Luft bleibt bis 25.000&nbsp;€?","Darüber bist du 2027 kein Kleinunternehmer mehr","rest","grenzen-check.html#calc","Kleinunternehmer Tipps","",""),
+("Stundensatz-Rechner","Das steckt in der Excel-Vorlage","Mit Szenarien und Projekt-Kalkulation","img/stundensatz-03.jpg|fit","stundensatz.html#inhalt","Excel-Vorlagen für Selbstständige","",""),
+("Auto zu über 50&nbsp;% betrieblich?","Dann gibt es keine Kilometerpauschale mehr","Privatauto oder Betriebsvermögen – die Grenzen","fk50","fahrtkosten-absetzen-selbststaendige.html#privatvermoegen","Selbstständig: Preise & Geld","",""),
+("EÜR 2026: Bis wann abgeben?","Die Fristen für deine Steuererklärung","Zusammen mit der Einkommensteuererklärung","eurfrist","euer-kleinunternehmer.html#elster","Kleinunternehmer Tipps","",""),
+]
 CSS="""*{box-sizing:border-box}body{margin:0;width:1000px;height:1500px;font-family:'DejaVu Sans',Arial,sans-serif}
 .p{width:1000px;height:1500px;padding:80px 72px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
 .serif{font-family:'DejaVu Serif',Georgia,serif;font-weight:700}.brand{font-size:30px;letter-spacing:.06em}
@@ -209,6 +218,18 @@ def render(i,t):
         mid='<div style="background:#fff;border-radius:28px;padding:30px 38px;box-shadow:0 12px 32px rgba(31,58,95,.12)"><div style="font-size:28px;color:#5A6573;font-weight:700;margin-bottom:8px">AB 1.1.2027 VERNICHTEN</div>'+"".join(f'<div style="padding:16px 0;border-top:2px solid #E3E8EE"><div style="display:flex;justify-content:space-between;font-size:34px;color:#1B2430"><span>{a}</span><b>{b}</b></div><div class=serif style="font-size:46px;color:#2E7D6B">{c}</div></div>' for a,b,c in rows)+'<div style="font-size:24px;color:#5A6573;margin-top:8px">Ausnahme z. B.: Kaufbelege für Anschaffungen, die du noch abschreibst</div></div>'
     elif extra=="formel":
         mid=f'<div style="background:rgba(255,255,255,.12);border-radius:28px;padding:40px 44px;text-align:center"><div class=serif style="font-size:48px;color:{fg}">Umsatzziel pro Jahr</div><div style="height:6px;background:{acc};margin:22px 40px;border-radius:3px"></div><div class=serif style="font-size:48px;color:{fg}">abrechenbare Stunden</div><div style="font-size:32px;color:{mut};margin-top:30px">Beispiel: 63.910 € ÷ 984 h</div><div class=serif style="font-size:110px;color:{acc};line-height:1.15">≈ 65 €</div></div>'
+    elif extra=="fkwege":
+        rows=[("Zum Kunden, zur Bank, zum Lieferanten","0,30 €","je gefahrenem km"),("Zum eigenen Büro, Laden, Atelier","0,38 €","je vollem km, einfache Strecke"),("Betrieblich mit Bahn, Bus oder Taxi","Ticket","tatsächliche Kosten")]
+        mid='<div style="background:#fff;border-radius:28px;padding:20px 38px;box-shadow:0 12px 32px rgba(31,58,95,.12)">'+"".join(f'<div style="display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;{"border-top:2px solid #E3E8EE" if k else ""}"><div style="font-size:33px;color:#1B2430;line-height:1.3">{a}</div><div style="flex:none;text-align:right"><div class=serif style="font-size:60px;color:#1F3A5F;line-height:1.1">{b}</div><div style="font-size:24px;color:#5A6573;font-weight:700">{c}</div></div></div>' for k,(a,b,c) in enumerate(rows))+'</div>'
+    elif extra=="homekm":
+        mid=f'<div style="background:rgba(255,255,255,.12);border-radius:28px;padding:38px 42px"><div style="display:flex;justify-content:space-between;align-items:center;font-size:36px;font-weight:700;color:{fg}"><span>🏠 Wohnung</span><span style="color:{acc}">⇄ 15 km ⇄</span><span>Kunde</span></div><div style="height:4px;background:{mut};opacity:.4;margin:28px 0"></div><div style="font-size:34px;color:{mut}">30 km × 0,30 € =</div><div class=serif style="font-size:130px;color:{fg};line-height:1.1">9,00 €</div><div style="font-size:30px;color:{mut}">Betriebsausgabe für diesen Termin</div></div>'
+    elif extra=="rest":
+        mid='<div style="background:#fff;border-radius:28px;padding:38px 42px;box-shadow:0 12px 32px rgba(31,58,95,.12)"><div style="display:flex;justify-content:space-between;font-size:28px;color:#5A6573;font-weight:700"><span>EINGEGANGEN BIS 30.11.</span><span>GRENZE</span></div><div style="display:flex;justify-content:space-between;align-items:baseline"><span class=serif style="font-size:84px;color:#1F3A5F">21.900 €</span><span class=serif style="font-size:52px;color:#5A6573">25.000 €</span></div><div style="height:34px;background:#E3E8EE;border-radius:17px;overflow:hidden;margin:18px 0 26px"><div style="width:87.6%;height:100%;background:#E0A800"></div></div><div style="font-size:38px;color:#1B2430"><b style="color:#2E7D6B">Noch 3.100 € Luft</b> im Dezember</div><div style="font-size:26px;color:#5A6573;margin-top:10px">Beispiel · es zählen die 2026 eingenommenen Umsätze</div></div>'
+    elif extra=="fk50":
+        rows=[("unter 10&nbsp;%","Privatauto: Pauschalen","#D4EDDA","#0F5132"),("10 bis 50&nbsp;%","Wahlrecht","#FFF3CD","#664D03"),("über 50&nbsp;%","Betriebsvermögen","#F8D7DA","#842029")]
+        mid=f'<div style="background:rgba(255,255,255,.12);border-radius:28px;padding:34px 38px"><div style="font-size:28px;color:{mut};font-weight:700;margin-bottom:16px">BETRIEBLICHER ANTEIL ALLER KILOMETER</div>'+"".join(f'<div class=light style="background:{b};color:{c};justify-content:space-between;font-size:31px;white-space:nowrap"><span>{l}</span><span>{r}</span></div>' for l,r,b,c in rows)+'</div>'
+    elif extra=="eurfrist":
+        mid='<div style="display:flex;gap:26px">'+"".join(f'<div style="flex:1;background:#fff;border-radius:24px;overflow:hidden;text-align:center;box-shadow:0 12px 28px rgba(31,58,95,.14)"><div style="background:{c};color:#fff;font-size:28px;font-weight:700;padding:14px">{h}</div><div class=serif style="font-size:104px;color:#1F3A5F;line-height:1.2">{d}</div><div style="font-size:34px;font-weight:700;color:#1B2430">{m}</div><div style="font-size:26px;color:#5A6573;padding:8px 14px 24px">{x}</div></div>' for h,d,m,x,c in [("SELBST ERSTELLT","2.","Aug. 2027","weil der 31.7. ein Samstag ist","#2E7D6B"),("MIT BERATUNG","29.","Feb. 2028","sofern nicht früher angefordert","#1F3A5F")])+'</div>'
     elif extra and extra.startswith("img/") and extra.endswith("|fit"):
         from PIL import Image as _I
         fp=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..","docs",extra[:-4]); px=_I.open(fp).convert("RGB").getpixel((5,5))
@@ -223,7 +244,7 @@ def render(i,t):
     return h
 import sys
 BATCH=int(sys.argv[1]) if len(sys.argv)>1 else 2
-LST,OFF,START,CSVN={1:(P,0,datetime.date(2026,10,16),"pinterest-pins.csv"),2:(P2,12,datetime.date(2026,10,17),"pinterest-pins-2.csv"),3:(P3,18,datetime.date(2026,10,18),"pinterest-pins-3.csv"),4:(P4,19,datetime.date(2026,10,25),None),5:(P5,26,datetime.date(2026,11,1),None),6:(P6,33,datetime.date(2026,11,8),None),7:(P7,40,datetime.date(2026,11,15),None),8:(P8,47,datetime.date(2026,11,22),None),9:(P9,54,datetime.date(2026,11,29),None)}[BATCH]
+LST,OFF,START,CSVN={1:(P,0,datetime.date(2026,10,16),"pinterest-pins.csv"),2:(P2,12,datetime.date(2026,10,17),"pinterest-pins-2.csv"),3:(P3,18,datetime.date(2026,10,18),"pinterest-pins-3.csv"),4:(P4,19,datetime.date(2026,10,25),None),5:(P5,26,datetime.date(2026,11,1),None),6:(P6,33,datetime.date(2026,11,8),None),7:(P7,40,datetime.date(2026,11,15),None),8:(P8,47,datetime.date(2026,11,22),None),9:(P9,54,datetime.date(2026,11,29),None),10:(P10,61,datetime.date(2026,12,6),None)}[BATCH]
 ROOT=os.path.join(os.path.dirname(os.path.abspath(__file__)),"..")
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1000,'height':1500})

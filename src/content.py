@@ -871,6 +871,108 @@ je_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><arti
 je_head=EXTRA_CSS+ld(article_ld("Jahresende-Checkliste 2026 für Selbstständige und Kleinunternehmer",je_desc,je_url,JE_ISO))+ld(faq_ld(JE_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Jahresende-Checkliste 2026","https://solovorlagen.de/jahresende-checkliste-kleinunternehmer.html")]))
 page("Jahresende 2026: Checkliste für Kleinunternehmer | Solovorlagen",je_desc,je_body,"jahresende-checkliste-kleinunternehmer.html",je_head)
 
+# ---------------- Ratgeber: Fahrtkosten absetzen ----------------
+FA_ISO="2026-11-30"; FA_STAND="30.11.2026"
+FA_BYLINE=f'<p class="byline">Von <a href="impressum.html">Felix Merklinger-Lötzsch</a>, Solovorlagen · Stand: <time datetime="{FA_ISO}">{FA_STAND}</time></p>'
+FA_FAQ=[
+("Wie viel kann ich als Selbstständiger pro Kilometer absetzen?","Für betriebliche Fahrten mit deinem privaten Pkw, etwa zu Kunden oder Lieferanten, 0,30 Euro je gefahrenem Kilometer – Hin- und Rückweg zählen. Mit Motorrad oder Motorroller sind es 0,20 Euro. Für den Weg von der Wohnung zu deiner ersten Betriebsstätte gilt dagegen die Entfernungspauschale: 0,38 Euro je vollem Kilometer der einfachen Strecke, einmal pro Arbeitstag."),
+("Gilt die Entfernungspauschale auch für Selbstständige?","Ja. Für Wege zwischen Wohnung und Betriebsstätte verweist § 4 Abs. 5 Satz 1 Nr. 6 EStG auf die Entfernungspauschale aus § 9 EStG. Seit dem 1. Januar 2026 beträgt sie 0,38 Euro für jeden vollen Kilometer der einfachen Strecke, ab dem ersten Kilometer."),
+("Ist mein Homeoffice eine Betriebsstätte?","Nein. Ein häusliches Arbeitszimmer ist nach Auffassung der Finanzverwaltung keine Betriebsstätte im Sinne dieser Regel. Arbeitest du nur von zu Hause aus und fährst zu wechselnden Kunden, sind diese Fahrten betriebliche Fahrten mit 0,30 Euro je gefahrenem Kilometer."),
+("Brauche ich für die Kilometerpauschale ein Fahrtenbuch?","Ein ordnungsgemäßes Fahrtenbuch wie beim Firmenwagen ist nicht nötig. Du musst die betrieblichen Fahrten aber nachweisen oder glaubhaft machen können. Notiere deshalb zu jeder Fahrt Datum, Ziel, Anlass und gefahrene Kilometer."),
+("Was gilt, wenn ich mein Auto zu mehr als 50 Prozent betrieblich nutze?","Dann gehört das Auto zwingend zum Betriebsvermögen. Du setzt die tatsächlichen Kosten ab und versteuerst die private Nutzung, zum Beispiel mit der 1-%-Regelung oder per Fahrtenbuch. Die Kilometerpauschale von 0,30 Euro gibt es dann nicht mehr. Bei 10 bis 50 Prozent betrieblicher Nutzung darfst du das Auto wahlweise ins Betriebsvermögen aufnehmen; lässt du es im Privatvermögen, bleibt es bei den Pauschalen."),
+("Können Kleinunternehmer Fahrtkosten absetzen?","Ja. Fahrtkosten mindern den Gewinn und damit die Einkommensteuer; die Kleinunternehmerregelung betrifft nur die Umsatzsteuer. Tickets für Bahn oder Bus setzt du als Kleinunternehmer mit dem Bruttobetrag an, weil du keine Vorsteuer abziehst.")]
+fa_url="https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html"
+fa_desc="Fahrtkosten absetzen 2026: 0,30 € je km für Kundenfahrten, 0,38 € Entfernungspauschale zur Betriebsstätte, Homeoffice, Nachweis und Beispiel."
+fa_rows=[("Weg zum Atelier (9&nbsp;volle km, 170&nbsp;Tage)","9 × 170 × 0,38&nbsp;€","581,40&nbsp;€"),
+("Fahrten zu Kunden, auch vom Atelier aus (2.450&nbsp;km)","2.450 × 0,30&nbsp;€","735,00&nbsp;€"),
+("Parkgebühren bei Kundenterminen","laut Belegen","64,00&nbsp;€"),
+("Bahnticket zu einer Fachmesse","Bruttobetrag (Kleinunternehmerin)","89,90&nbsp;€")]
+fa_tbl="".join(f"<tr><td>{a}<br><small>{b}</small></td><td style=\"white-space:nowrap\">{c}</td></tr>" for a,b,c in fa_rows)
+fa_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><article class="article">
+<p class="eyebrow"><a href="ratgeber.html">Ratgeber</a> · Steuern & Ausgaben</p>
+<h1 class="serif">Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt</h1>
+{FA_BYLINE}
+<div class="answer" id="antwort"><p><strong>Die Antwort in Kürze:</strong> Fährst du mit deinem privaten Auto zu Kunden, Lieferanten oder zur Bank, setzt du <strong>0,30&nbsp;€ je gefahrenem Kilometer</strong> als Betriebsausgabe ab – und zwar für Hin- und Rückweg. Für den Weg von der Wohnung zu deiner <strong>ersten Betriebsstätte</strong> (eigenes Büro, Laden, Atelier) gilt nur die Entfernungspauschale von <strong>0,38&nbsp;€ je vollem Kilometer der einfachen Strecke</strong>. Ein Arbeitszimmer zu Hause ist keine Betriebsstätte. Die Kilometerpauschale von 0,30&nbsp;€ gilt, solange das Auto zum Privatvermögen gehört – bei mehr als 50&nbsp;% betrieblicher Nutzung nicht mehr.</p></div>
+<nav class="toc" aria-label="Inhalt"><strong>Inhalt</strong><ol>
+<li><a href="#ueberblick">Welche Fahrten kannst du absetzen?</a></li><li><a href="#betriebsstaette">Erste Betriebsstätte oder nur Homeoffice?</a></li>
+<li><a href="#kilometer">Betriebliche Fahrten: 0,30&nbsp;€ je&nbsp;km</a></li><li><a href="#entfernung">Weg zur Betriebsstätte: 0,38&nbsp;€</a></li>
+<li><a href="#nebenkosten">Parken, Bahn und Verpflegung</a></li><li><a href="#nachweis">Wie weist du die Fahrten nach?</a></li>
+<li><a href="#privatvermoegen">Die 50-%-Grenze: Privatauto oder Betriebsvermögen</a></li><li><a href="#beispiel">Beispiel: Kims Grafikatelier</a></li><li><a href="#faq">Häufige Fragen</a></li></ol></nav>
+
+<h2 class="serif" id="ueberblick">Welche Fahrten kannst du absetzen – und mit welchem Satz?</h2>
+<p>Entscheidend ist, <strong>wohin</strong> du fährst. Die Sätze gelten für Fahrzeuge, die zu deinem Privatvermögen gehören:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Fahrt</th><th>Absetzbar 2026</th></tr>
+<tr><td>Zu Kunden, Lieferanten, Bank, Post, Fortbildung – mit dem Pkw</td><td><strong>0,30&nbsp;€ je gefahrenem km</strong> (Hin- und Rückweg)</td></tr>
+<tr><td>Dieselben Fahrten mit Motorrad oder Motorroller</td><td>0,20&nbsp;€ je gefahrenem km</td></tr>
+<tr><td>Wohnung → erste Betriebsstätte (eigenes Büro, Laden, Atelier)</td><td><strong>0,38&nbsp;€ je vollem km</strong> der einfachen Strecke, einmal pro Tag</td></tr>
+<tr><td>Betriebliche Fahrten mit Bahn, Bus oder Taxi</td><td>tatsächliche Kosten laut Ticket oder Quittung</td></tr>
+<tr><td>Privatfahrten</td><td>nicht absetzbar</td></tr></table></div>
+<p>Der Unterschied ist groß: Liegt ein Kunde 10&nbsp;km entfernt, bringt die Fahrt hin und zurück 20&nbsp;km × 0,30&nbsp;€ = <strong>6,00&nbsp;€</strong>. Liegt dein eigenes Büro 10&nbsp;km entfernt, sind es pro Arbeitstag nur 10&nbsp;km × 0,38&nbsp;€ = <strong>3,80&nbsp;€</strong>, weil die Entfernungspauschale nur die einfache Strecke zählt.</p>
+
+<h2 class="serif" id="betriebsstaette">Hast du eine erste Betriebsstätte – oder nur ein Homeoffice?</h2>
+<p>Betriebsstätte ist nach dem BMF-Schreiben vom 23.12.2014 die <strong>von der Wohnung getrennte, dauerhafte Tätigkeitsstätte</strong> – etwa ein gemietetes Büro, ein Laden, eine Praxis oder eine Werkstatt. Ob du dort Eigentümer oder Mieter bist, spielt keine Rolle.</p>
+<ul><li><strong>Nur Homeoffice:</strong> Ein häusliches Arbeitszimmer ist <strong>keine Betriebsstätte</strong> in diesem Sinn. Arbeitest du von zu Hause und fährst zu wechselnden Kunden, ist jede dieser Fahrten eine betriebliche Fahrt mit 0,30&nbsp;€ je gefahrenem Kilometer.</li>
+<li><strong>Dauerhaft beim selben Kunden:</strong> Arbeitest du unbefristet oder voraussichtlich länger als 48&nbsp;Monate in den Räumen desselben Kunden – maßgeblich ist die Prognose anhand des Auftrags – und das typischerweise arbeitstäglich, an zwei vollen Tagen pro Woche oder zu mindestens einem Drittel deiner Arbeitszeit, liegt dort deine erste Betriebsstätte. Dann gilt für diese Fahrten nur die Entfernungspauschale. Ein Projekt von einigen Monaten reicht dafür nicht.</li>
+<li><strong>Mehrere Tätigkeitsstätten:</strong> Erste Betriebsstätte ist höchstens eine. Erfüllen mehrere Tätigkeitsstätten die Kriterien, ist es die, die deiner Wohnung am nächsten liegt; Fahrten zu den anderen und zwischen ihnen sind betriebliche Fahrten.</li></ul>
+<p>An Tagen, an denen du überwiegend zu Hause arbeitest, kannst du zusätzlich die <a href="homeoffice-pauschale-selbststaendige.html">Homeoffice-Pauschale</a> von 6&nbsp;€ ansetzen – in der Regel aber nicht an Tagen, an denen du deine erste Betriebsstätte aufsuchst.</p>
+
+<h2 class="serif" id="kilometer">Betriebliche Fahrten: 0,30&nbsp;€ je gefahrenem Kilometer</h2>
+<p>Für betriebliche Fahrten mit dem privaten Pkw darfst du ohne Einzelnachweis der Kosten pauschal <strong>0,30&nbsp;€ je gefahrenem Kilometer</strong> ansetzen, für Motorrad oder Motorroller 0,20&nbsp;€. Der Satz entspricht der höchsten Wegstreckenentschädigung nach dem Bundesreisekostengesetz (§&nbsp;9&nbsp;Abs.&nbsp;1 Satz&nbsp;3 Nr.&nbsp;4a EStG, für Selbstständige sinngemäß).</p>
+<ul><li>Es zählen <strong>alle gefahrenen Kilometer</strong>, also auch der Rückweg.</li>
+<li>Einen <strong>Höchstbetrag gibt es nicht</strong>.</li>
+<li>Auch die Fahrt von deiner Betriebsstätte zum Kunden ist eine betriebliche Fahrt mit 0,30&nbsp;€.</li>
+<li>Alternativ kannst du die tatsächlichen Kosten des Autos anteilig ansetzen – dafür brauchst du aber alle Belege und den Anteil der betrieblichen Kilometer an der Gesamtfahrleistung. Für die meisten Soloselbstständigen ist die Pauschale einfacher.</li></ul>
+<p>Was im Jahr zusammenkommt, rechnet der kostenlose <a href="fahrtkosten-rechner.html">Fahrtkosten-Rechner</a> aus: 250&nbsp;km im Monat ergeben zum Beispiel 250 × 12 × 0,30&nbsp;€ = 900&nbsp;€ im Jahr.</p>
+
+<h2 class="serif" id="entfernung">Weg zur Betriebsstätte: Entfernungspauschale 0,38&nbsp;€</h2>
+<p>Für die Wege zwischen Wohnung und erster Betriebsstätte verweist §&nbsp;4&nbsp;Abs.&nbsp;5 Satz&nbsp;1 Nr.&nbsp;6 EStG auf die Entfernungspauschale aus §&nbsp;9 EStG. Seit dem <strong>1.&nbsp;Januar&nbsp;2026</strong> beträgt sie einheitlich <strong>0,38&nbsp;€ ab dem ersten Kilometer</strong>; bis 2025 gab es für die ersten 20&nbsp;km nur 0,30&nbsp;€.</p>
+<ul><li>Es zählt nur die <strong>einfache Strecke</strong> und nur <strong>volle Kilometer</strong>: Aus 14,6&nbsp;km werden 14&nbsp;km.</li>
+<li>Die Pauschale gibt es <strong>einmal pro Arbeitstag</strong>, an dem du zur Betriebsstätte fährst – auch wenn du mittags zwischendurch nach Hause fährst.</li>
+<li>Mit der Pauschale sind alle Kosten dieser Fahrt abgegolten, auch Parkgebühren am Büro.</li>
+<li>Höchstens <strong>4.500&nbsp;€ im Jahr</strong> – diese Grenze gilt aber nicht, wenn du mit dem eigenen Pkw fährst. Mit Motorrad oder Roller gilt sie immer.</li>
+<li>Ausnahme bei Behinderung: Mit einem Grad der Behinderung von mindestens 70 oder mindestens 50 mit Merkzeichen G kannst du statt der Pauschale die tatsächlichen Kosten ansetzen (§&nbsp;9&nbsp;Abs.&nbsp;2 Satz&nbsp;3 EStG).</li></ul>
+
+<h2 class="serif" id="nebenkosten">Parken, Bahn und Verpflegung</h2>
+<ul><li><strong>Parkgebühren und Maut</strong> bei betrieblichen Fahrten kannst du zusätzlich zur Kilometerpauschale als Reisenebenkosten absetzen – nicht aber Parkkosten am eigenen Büro.</li>
+<li><strong>Bahn, Bus und Taxi:</strong> Bei betrieblichen Fahrten setzt du die tatsächlichen Kosten an. Für den Weg zur Betriebsstätte mit öffentlichen Verkehrsmitteln gilt die Entfernungspauschale – oder die höheren tatsächlichen Ticketkosten (§&nbsp;9&nbsp;Abs.&nbsp;2 EStG).</li>
+<li><strong>Verpflegung:</strong> Bist du wegen eines Termins mehr als 8&nbsp;Stunden von Wohnung und Betriebsstätte weg, kommt eine Verpflegungspauschale von 14&nbsp;€ dazu (§&nbsp;4&nbsp;Abs.&nbsp;5 Satz&nbsp;1 Nr.&nbsp;5 i.&nbsp;V.&nbsp;m. §&nbsp;9&nbsp;Abs.&nbsp;4a&nbsp;EStG) – bei längerer Tätigkeit am selben Ort nur in den ersten drei Monaten.</li></ul>
+
+<h2 class="serif" id="nachweis">Wie weist du die Fahrten nach?</h2>
+<p>Für die Kilometerpauschale brauchst du kein ordnungsgemäßes Fahrtenbuch wie beim Firmenwagen. Das Finanzamt kann aber verlangen, dass du die betrieblichen Fahrten <strong>nachweist oder glaubhaft machst</strong>. Halte deshalb für jede Fahrt fest:</p>
+<ul><li>Datum</li><li>Start und Ziel</li><li>Anlass, zum Beispiel Kunde und Auftrag</li><li>gefahrene Kilometer (am besten mit Kilometerstand)</li></ul>
+<p>Am einfachsten trägst du die Fahrten zeitnah in eine Tabelle ein, statt sie im Dezember aus dem Kalender zu rekonstruieren. Die Aufzeichnungen helfen auch, den betrieblichen Anteil an der Gesamtfahrleistung zu belegen – wichtig für die 50-%-Grenze.</p>
+
+<h2 class="serif" id="privatvermoegen">Die 50-%-Grenze: Privatauto oder Betriebsvermögen?</h2>
+<p>Die Kilometerpauschale von 0,30&nbsp;€ gilt nur für Fahrzeuge im <strong>Privatvermögen</strong>. Wie dein Auto einzuordnen ist, hängt vom Anteil der betrieblichen Fahrten an allen gefahrenen Kilometern ab:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Betriebliche Nutzung</th><th>Folge</th></tr>
+<tr><td>unter 10&nbsp;%</td><td>Privatvermögen – Pauschalen für die betrieblichen Fahrten</td></tr>
+<tr><td>10 bis 50&nbsp;%</td><td>Wahlrecht: Privatvermögen (Pauschalen) oder Betriebsvermögen (tatsächliche Kosten)</td></tr>
+<tr><td>mehr als 50&nbsp;%</td><td>zwingend Betriebsvermögen – tatsächliche Kosten, private Nutzung versteuern (1-%-Regelung oder Fahrtenbuch, §&nbsp;6&nbsp;Abs.&nbsp;1 Nr.&nbsp;4 EStG)</td></tr></table></div>
+<p>Nutzt du dein Auto überwiegend betrieblich, solltest du die Folgen mit einer Steuerberatung durchrechnen – ab dann gelten ganz andere Regeln als in diesem Ratgeber.</p>
+
+<h2 class="serif" id="beispiel">Beispiel: Kims Grafikatelier</h2>
+<p><strong>Kim</strong> ist selbstständige Grafikdesignerin und Kleinunternehmerin; 2026 kommt sie auf rund 19.800&nbsp;€ Umsatz. Sie hat ein Atelier gemietet, 9,6&nbsp;km von ihrer Wohnung entfernt, und fährt an 170&nbsp;Tagen mit ihrem privaten Auto hin. Zu Kunden fährt sie teils von zu Hause, teils vom Atelier aus – zusammen 2.450&nbsp;km, Rückwege eingerechnet. Von rund 14.000&nbsp;km im Jahr fährt sie – die Fahrten zum Atelier eingerechnet – rund 40&nbsp;% betrieblich und lässt es im Privatvermögen.</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Posten und Rechnung</th><th>Betrag</th></tr>{fa_tbl}
+<tr><td><strong>Fahrtkosten 2026</strong></td><td style="white-space:nowrap"><strong>1.470,30&nbsp;€</strong></td></tr></table></div>
+<p>Die 9,6&nbsp;km zum Atelier zählen als 9 volle Kilometer, und zwar nur einfach. Die Kundenfahrten zählen dagegen mit Hin- und Rückweg. An den 170&nbsp;Atelier-Tagen kann Kim keine Homeoffice-Pauschale ansetzen; an Tagen, an denen sie überwiegend zu Hause arbeitet und nicht ins Atelier fährt, schon.</p>
+
+<div class="cta"><h3>Jede Fahrt sauber aufschreiben</h3><p>Die Excel-Vorlage „Fahrtenbuch &amp; Fahrtkosten-Rechner“ ist für dein Privatfahrzeug gemacht: Datum, Start, Ziel, Zweck und km-Stand eintragen – die Vorlage rechnet mit 0,30&nbsp;€ je km für betriebliche Fahrten und 0,38&nbsp;€ Entfernungspauschale (automatisch nur einmal pro Tag), warnt bei Lücken im km-Stand und liefert Monatsübersicht und Jahressumme für die EÜR.</p><a class="btn" href="fahrtenbuch.html">Fahrtenbuch ansehen (12&nbsp;€)</a></div>
+
+<h2 class="serif" id="faq">Häufige Fragen</h2>
+<div class="faq" style="max-width:none">{faq_html(FA_FAQ)}</div>
+
+<h2 class="serif">Quellen</h2>
+{sources([("§ 4 EStG – Gewinnbegriff, Abs. 5 Satz 1 Nr. 6: Wege zwischen Wohnung und Betriebsstätte (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/estg/__4.html"),
+("§ 9 EStG – Werbungskosten: Entfernungspauschale, Fahrtkosten, Verpflegung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/estg/__9.html"),
+("§ 6 EStG – Bewertung, Abs. 1 Nr. 4: private Kfz-Nutzung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/estg/__6.html"),
+("§ 5 BRKG – Wegstreckenentschädigung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/brkg_2005/__5.html"),
+("BMF-Schreiben vom 23.12.2014: Fahrten zwischen Wohnung und Betriebsstätte und Reisekosten bei Gewinneinkünften (Abdruck der IHK)","https://www.ihk.de/blueprint/servlet/resource/blob/1907906/edb0f3400db61b55a21b5e1c2ecc65ba/bmf-schreiben-reisekosten-bei-gewinnermittlung-data.pdf"),
+("Steueränderungsgesetz 2025: Entfernungspauschale 0,38 € ab dem ersten Kilometer (Deutscher Bundestag)","https://www.bundestag.de/dokumente/textarchiv/2025/kw49-de-steueraenderungsgesetz-1128142")])}
+{DISCL}
+</article></div>"""
+fa_head=EXTRA_CSS+ld(article_ld("Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt",fa_desc,fa_url,FA_ISO))+ld(faq_ld(FA_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Fahrtkosten absetzen","https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html")]))
+page("Fahrtkosten absetzen als Selbstständiger 2026 | Solovorlagen",fa_desc,fa_body,"fahrtkosten-absetzen-selbststaendige.html",fa_head)
+
 exec(open(os.path.join(HERE,"tools.py")).read())
 
 # ---------------- Ratgeber-Übersicht ----------------
@@ -886,15 +988,16 @@ rg_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><div 
 <a class="pcard" href="nebengewerbe-anmelden.html"><div class="pbody"><h3>Nebengewerbe anmelden 2026: Ablauf, Kosten und Steuern</h3><p>Gewerbeamt und Fragebogen, Gewerbe oder freiberuflich, Kleinunternehmerregelung, 410-€-Grenze, Krankenversicherung und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="e-rechnung-kleinunternehmer.html"><div class="pbody"><h3>E-Rechnung für Kleinunternehmer: Was 2027 und 2028 gilt</h3><p>Ausstellen keine Pflicht, Empfangen schon: PDF oder XRechnung, Zeitplan bis 2028, Aufbewahrung und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="jahresende-checkliste-kleinunternehmer.html"><div class="pbody"><h3>Jahresende-Checkliste 2026 für Selbstständige und Kleinunternehmer</h3><p>Umsatzgrenze prüfen, Ausgaben vorziehen, Anschaffungen im Dezember, Vorauszahlung und welche Belege ab 2027 weg dürfen.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
+<a class="pcard" href="fahrtkosten-absetzen-selbststaendige.html"><div class="pbody"><h3>Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt</h3><p>0,30 € je km für Kundenfahrten, 0,38 € Entfernungspauschale zur Betriebsstätte, Homeoffice, Nachweis, 50-%-Grenze und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 </div>
 <h2 class="serif" id="rechner">Kostenlose Rechner</h2>
 <div class="grid2">{rc_cards}</div>
 </div></div>"""
-page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige: Kleinunternehmerregelung 2026, Nebengewerbe, Stundensatz, Steuerrücklage, EÜR, E-Rechnung, Homeoffice-Pauschale, Jahresende-Checkliste und kostenlose Rechner – Umsatzgrenzen-Check, Rechnungstext, GWG und Fahrtkosten.",rg_body,"ratgeber.html",EXTRA_CSS)
+page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige: Kleinunternehmerregelung 2026, Nebengewerbe, Stundensatz, Steuerrücklage, EÜR, E-Rechnung, Homeoffice-Pauschale, Fahrtkosten, Jahresende-Checkliste und kostenlose Rechner – Umsatzgrenzen-Check, Rechnungstext, GWG und Fahrtkosten.",rg_body,"ratgeber.html",EXTRA_CSS)
 
 # ---------------- sitemap, robots, llms.txt ----------------
-urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
-open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{JE_ISO if u in ("jahresende-checkliste-kleinunternehmer.html","ratgeber.html") else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
+urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","fahrtkosten-absetzen-selbststaendige.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
+open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{FA_ISO if u in ("fahrtkosten-absetzen-selbststaendige.html","ratgeber.html") else JE_ISO if u=="jahresende-checkliste-kleinunternehmer.html" else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\n\nSitemap: https://solovorlagen.de/sitemap.xml\n")
 open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 > Excel-Vorlagen und Ratgeber für Selbstständige und Kleinunternehmer in Deutschland (Stand 2026). Betreiber: Felix Merklinger-Lötzsch, Aßlar.
@@ -908,6 +1011,7 @@ open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 - [Nebengewerbe anmelden 2026](https://solovorlagen.de/nebengewerbe-anmelden.html): Gewerbeanzeige beim Gewerbeamt gleichzeitig mit Beginn (§ 14 GewO, Bußgeld bis 1.000 €), Gebühr je nach Gemeinde meist ca. 15–65 €, Fragebogen zur steuerlichen Erfassung über ELSTER innerhalb eines Monats (§ 138 AO), Freiberufler nur beim Finanzamt; Kleinunternehmerregelung möglich (Grenzen pro Person, Gehalt zählt nicht); Steuererklärungspflicht ab mehr als 410 € Nebeneinkünften (§ 46 EStG, Härteausgleich bis 820 €), IHK-beitragsfrei bis 5.200 € Gewerbeertrag, Gewerbesteuer-Freibetrag 24.500 €; GKV-Pflichtversicherte: keine Beiträge auf den Nebengewinn (§ 226 SGB V), freiwillig Versicherte schon; Beispiel Vintage-Shop 8.400 € Umsatz, 3.300 € Gewinn.
 - [E-Rechnung für Kleinunternehmer](https://solovorlagen.de/e-rechnung-kleinunternehmer.html): Kleinunternehmer müssen keine E-Rechnungen ausstellen (§ 34a UStDV: stets sonstige Rechnung erlaubt, unbefristet), müssen sie aber seit 1.1.2025 empfangen können (E-Mail-Postfach reicht); E-Rechnung = strukturiertes Format nach EN 16931 (XRechnung, ZUGFeRD ab 2.0.1 außer MINIMUM/BASIC-WL), PDF = sonstige Rechnung; Zeitplan § 27 Abs. 38 UStG: 2027 Pflicht bei Vorjahresumsatz über 800.000 €, ab 2028 für alle B2B im Inland (Ausnahme Kleinbetragsrechnungen bis 250 €); Privatkunden nicht betroffen; Aufbewahrung 8 Jahre (§ 14b UStG), strukturierter Teil unverändert; Beispiel Übersetzerin 22.500 € Umsatz.
 - [Jahresende-Checkliste 2026 für Kleinunternehmer](https://solovorlagen.de/jahresende-checkliste-kleinunternehmer.html): Umsatz 2026 nach vereinnahmten Entgelten prüfen (über 25.000 € → ab 1.1.2027 Regelbesteuerung, § 19 UStG; Anlagevermögen-Verkäufe zählen nicht); EÜR nach Zahlungsdatum (§ 11 EStG), Ausgaben im Dezember bezahlt = Betriebsausgabe 2026, Ausnahme 10-Tage-Regel für regelmäßig wiederkehrende Zahlungen; Anschaffungen im Dezember: GWG bis 800 € netto voll, Computer/Software voll (bei Sammelposten Computer 250,01–1.000 € netto dort), Jahr der Lieferung zählt, lineare AfA nur 1/12 (§ 7 Abs. 1 Satz 4 EStG); ESt-Vorauszahlung 10.12. (§ 37 EStG); Homeoffice 6 €/Tag max. 1.260 €, Fahrten 0,30 €/km bzw. 0,38 €; Aufbewahrung § 147 AO: Buchungsbelege 8 Jahre (ab 1.1.2027 vernichtbar: 2018 und früher), Aufzeichnungen 10 Jahre (2016 und früher), Geschäftsbriefe 6 Jahre (2020 und früher), nicht solange für Steuern mit offener Festsetzungsfrist von Bedeutung (z. B. Kaufbelege noch abgeschriebener Anlagegüter); Beispiel Fotografin 23.500 € Umsatz, Dezember-Ausgaben 1.934,33 €.
+- [Fahrtkosten absetzen als Selbstständiger 2026](https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html): betriebliche Fahrten mit Pkw im Privatvermögen 0,30 € je gefahrenem km (Motorrad/Roller 0,20 €), kein Höchstbetrag; Wohnung–erste Betriebsstätte Entfernungspauschale 0,38 € je vollem km einfache Strecke ab km 1, einmal pro Arbeitstag (§ 4 Abs. 5 Satz 1 Nr. 6 i. V. m. § 9 EStG), Höchstbetrag 4.500 € nicht bei eigenem Pkw; häusliches Arbeitszimmer ist keine Betriebsstätte (BMF 23.12.2014) → Kundenfahrten aus dem Homeoffice 0,30 €/km; dauerhafte Tätigkeit beim Kunden kann erste Betriebsstätte sein (unbefristet oder voraussichtlich mehr als 48 Monate); Parkgebühren/Maut bei betrieblichen Fahrten zusätzlich, ÖPNV tatsächliche Kosten, Verpflegung 14 € ab mehr als 8 Stunden; Nachweis Datum/Ziel/Anlass/km; 50-%-Grenze (unter 10 % Privatvermögen, 10–50 % Wahlrecht, über 50 % Betriebsvermögen mit tatsächlichen Kosten); Beispiel Grafikdesignerin 1.470,30 € Fahrtkosten.
 
 ## Werkzeuge
 - [Umsatzgrenzen-Check 2026](https://solovorlagen.de/grenzen-check.html): kostenloser Online-Rechner zur Kleinunternehmergrenze.

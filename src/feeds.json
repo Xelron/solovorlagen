@@ -502,5 +502,68 @@
   "link": "https://solovorlagen.de/euer-kleinunternehmer.html#elster",
   "image": "https://solovorlagen.de/pins/pin-68.jpg",
   "date": "2026-12-12T04:00:00"
+ },
+ {
+  "id": "pin-69",
+  "board": "Kleinunternehmer Tipps",
+  "title": "Über 25.000 € Umsatz 2026? – Das ändert sich am 1. Januar 2027",
+  "description": "Wer 2026 mehr als 25.000 € Umsatz hatte, ist ab 1.1.2027 kein Kleinunternehmer mehr: Rechnungen mit Umsatzsteuer, Rechnungsnummer und Leistungsdatum, neue Preise, Umsatzsteuer-Voranmeldung und Vorsteuerabzug. Die Checkliste für den Wechsel im Ratgeber.",
+  "link": "https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html#checkliste",
+  "image": "https://solovorlagen.de/pins/pin-69.jpg",
+  "date": "2026-12-13T04:00:00"
+ },
+ {
+  "id": "pin-70",
+  "board": "Selbstständig: Preise & Geld",
+  "title": "Ab 2027 mit Umsatzsteuer? – Was das für deine Preise heißt",
+  "description": "Firmenkunden mit Vorsteuerabzug holen sich die Umsatzsteuer zurück – für sie ändert sich nichts. Bei Privatkunden musst du entscheiden: Preis um 19 % erhöhen oder weniger behalten. Aus 2.000 € brutto bleiben dir nur 1.680,67 €. Mehr im Ratgeber zur Regelbesteuerung ab 2027.",
+  "link": "https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html#preise",
+  "image": "https://solovorlagen.de/pins/pin-70.jpg",
+  "date": "2026-12-14T04:00:00"
+ },
+ {
+  "id": "pin-71",
+  "board": "Kleinunternehmer Tipps",
+  "title": "Leistung im Dezember, Geld im Januar? – Rechnung bleibt ohne Umsatzsteuer",
+  "description": "Endet deine Kleinunternehmerregelung zum 1.1.2027, zählt für jede Rechnung, wann du die Leistung ausgeführt hast. Was du bis 31.12.2026 leistest, bleibt steuerfrei – auch wenn der Kunde erst im Januar zahlt. Ausnahme: angezahlte Leistungen, die erst 2027 fertig werden. Mehr im Ratgeber.",
+  "link": "https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html#stichtag",
+  "image": "https://solovorlagen.de/pins/pin-71.jpg",
+  "date": "2026-12-15T04:00:00"
+ },
+ {
+  "id": "pin-72",
+  "board": "Selbstständig: Preise & Geld",
+  "title": "220 Homeoffice-Tage? – Abziehbar sind höchstens 1.260 €",
+  "description": "Die Homeoffice-Pauschale beträgt 6 € je Tag, höchstens 1.260 € im Jahr – das Maximum ist nach 210 Tagen erreicht. Auch Kleinunternehmer und Freiberufler können sie als Betriebsausgabe absetzen. Beispielrechnung mit Kundenterminen im Ratgeber.",
+  "link": "https://solovorlagen.de/homeoffice-pauschale-selbststaendige.html#beispiel",
+  "image": "https://solovorlagen.de/pins/pin-72.jpg",
+  "date": "2026-12-16T04:00:00"
+ },
+ {
+  "id": "pin-73",
+  "board": "Kleinunternehmer Tipps",
+  "title": "Nebengewerbe & Krankenkasse – Zahlst du extra Beiträge?",
+  "description": "Über den Job pflichtversichert? Dann fallen auf den Gewinn aus dem Nebengewerbe in der Regel keine zusätzlichen Beiträge an, solange die Selbstständigkeit nicht hauptberuflich ist. Freiwillig gesetzlich Versicherte zahlen auch auf den Nebengewinn, bei privater Versicherung ändert sich der Beitrag nicht. Familienversicherte sollten vorher mit der Krankenkasse sprechen.",
+  "link": "https://solovorlagen.de/nebengewerbe-anmelden.html#versicherung",
+  "image": "https://solovorlagen.de/pins/pin-73.jpg",
+  "date": "2026-12-17T04:00:00"
+ },
+ {
+  "id": "pin-74",
+  "board": "Selbstständig: Preise & Geld",
+  "title": "Wie viel Steuer pro Monat zurücklegen? – Zwei Beispiele 2026",
+  "description": "Bei 30.000 € Gewinn rund 216 € im Monat, bei 54.000 € rund 736 € – Einkommensteuer nach dem Tarif 2026 für Ledige ohne Kirchensteuer, mit Annahmen zu den Abzügen. Mit Puffer und Vorauszahlungsterminen im Ratgeber Steuerrücklage.",
+  "link": "https://solovorlagen.de/steuerruecklage-berechnen.html#beispiele",
+  "image": "https://solovorlagen.de/pins/pin-74.jpg",
+  "date": "2026-12-18T04:00:00"
+ },
+ {
+  "id": "pin-75",
+  "board": "Excel-Vorlagen für Selbstständige",
+  "title": "Kleinunternehmer-Cockpit – Siehst du die 25.000-€-Grenze kommen?",
+  "description": "Die Excel-Vorlage für Kleinunternehmer: Sie rechnet deinen Umsatz aufs Jahr hoch und warnt, wenn du über 25.000 € kommst und im Folgejahr kein Kleinunternehmer mehr bist. Dazu die Ampel für die 100.000-€-Grenze, EÜR-Übersicht und Steuerrücklage.",
+  "link": "https://solovorlagen.de/cockpit.html#fragen",
+  "image": "https://solovorlagen.de/pins/pin-75.jpg",
+  "date": "2026-12-19T04:00:00"
  }
 ]

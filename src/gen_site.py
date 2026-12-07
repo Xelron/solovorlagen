@@ -125,7 +125,7 @@ def page(title,desc,body,path,head=""):
 </html>
 """
     open(os.path.join(OUT,path),"w").write(_pic(h))
-FAQ="""<section class="band"><div class="wrap faq">
+FAQ="""<section class="band" id="fragen"><div class="wrap faq">
 <h2 class="serif">Häufige Fragen</h2>
 <h3>Wie bekomme ich die Datei?</h3><p>Direkt nach der Zahlung über den Download-Link auf der Bestätigungsseite und zusätzlich per E-Mail von Digistore24.</p>
 <h3>Funktioniert das mit Google Sheets oder auf dem Mac?</h3><p>Ja. Die Vorlagen sind normale Excel-Dateien (.xlsx) und laufen in Microsoft Excel (Windows und Mac), Google Sheets und LibreOffice.</p>

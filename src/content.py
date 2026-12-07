@@ -172,7 +172,7 @@ ku_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><arti
 
 <h2 class="serif" id="25000">Was passiert, wenn ich mehr als 25.000 € Umsatz mache?</h2>
 <p>Im <strong>laufenden Jahr</strong> passiert zunächst nichts: Du bleibst Kleinunternehmer, solange du unter 100.000 € bleibst. Im <strong>Folgejahr</strong> ist die Kleinunternehmerregelung dann aber ausgeschlossen, weil dein Vorjahresumsatz über 25.000 € lag. Diese Grenze überrascht viele, weil sie erst im Januar spürbar wird – dann müssen Rechnungen plötzlich Umsatzsteuer enthalten.</p>
-<p><strong>Tipp:</strong> Wer im Herbst merkt, dass er die 25.000 € knapp überschreiten wird, sollte frühzeitig Preise, Rechnungsvorlagen und die Kommunikation mit Stammkunden auf das neue Jahr vorbereiten.</p>
+<p><strong>Tipp:</strong> Wer im Herbst merkt, dass er die 25.000 € knapp überschreiten wird, sollte frühzeitig Preise, Rechnungsvorlagen und die Kommunikation mit Stammkunden auf das neue Jahr vorbereiten. Was ab dem Wechsel konkret gilt, erklärt der Ratgeber <a href="regelbesteuerung-kleinunternehmer.html">Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt</a>.</p>
 
 <h2 class="serif" id="gruendung">Was gilt im Gründungsjahr?</h2>
 <p>Wer seine Tätigkeit im laufenden Jahr neu aufnimmt, hat noch keinen Vorjahresumsatz. Dann gilt: Der Umsatz im Gründungsjahr darf <strong>25.000 €</strong> nicht überschreiten. Eine Hochrechnung auf ein volles Jahr findet nicht mehr statt – es zählt der tatsächliche Umsatz. Wird die Grenze überschritten, endet die Regelung ebenfalls sofort.</p>
@@ -820,7 +820,7 @@ je_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><arti
 <li><strong>Kleinunternehmer:</strong> Du setzt Ausgaben brutto an, also inklusive Umsatzsteuer, weil du keine Vorsteuer abziehst.</li></ul>
 
 <h2 class="serif" id="anschaffungen">4. Was gilt für Anschaffungen im Dezember?</h2>
-<p>Bei Anschaffungen kommt es darauf an, ob du sie sofort absetzen darfst oder abschreiben musst. Maßgeblich ist das Jahr der <strong>Lieferung</strong>: Was bis zum 31.&nbsp;Dezember bei dir ankommt, ist 2026 angeschafft. Die Grenzen gelten immer <strong>netto</strong>; Kleinunternehmer setzen den Bruttobetrag ab.</p>
+<p>Bei Anschaffungen kommt es darauf an, ob du sie sofort absetzen darfst oder abschreiben musst. Maßgeblich ist das Jahr der <strong>Lieferung</strong>: Was bis zum 31.&nbsp;Dezember bei dir ankommt, ist 2026 angeschafft. Die Grenzen gelten immer <strong>netto</strong>; Kleinunternehmer setzen den Bruttobetrag ab. Wirst du ab 2027 regelbesteuert, beachte: Vorsteuer bekommst du nur für Lieferungen ab dem 1.1.2027 – große Anschaffungen können sich deshalb im Januar mehr lohnen – siehe <a href="regelbesteuerung-kleinunternehmer.html#vorsteuer">Regelbesteuerung ab 2027</a>.</p>
 <div class="tblwrap"><table class="tbl sm"><tr><th>Anschaffung im Dezember 2026</th><th>Abzug 2026</th></tr>
 <tr><td>bis 800&nbsp;€ netto (geringwertiges Wirtschaftsgut)</td><td><strong>voller Betrag</strong> – keine Kürzung nach Monaten (ohne Sammelposten)</td></tr>
 <tr><td>Computer, Laptop, Software</td><td><strong>voller Betrag</strong> dank 1 Jahr Nutzungsdauer – bei Sammelposten 2026 gehören Computer von 250,01 bis 1.000&nbsp;€ netto dort hinein</td></tr>
@@ -973,6 +973,133 @@ fa_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><arti
 fa_head=EXTRA_CSS+ld(article_ld("Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt",fa_desc,fa_url,FA_ISO))+ld(faq_ld(FA_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Fahrtkosten absetzen","https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html")]))
 page("Fahrtkosten absetzen als Selbstständiger 2026 | Solovorlagen",fa_desc,fa_body,"fahrtkosten-absetzen-selbststaendige.html",fa_head)
 
+# ---------------- Ratgeber: Regelbesteuerung ab 2027 ----------------
+RB_ISO="2026-12-07"; RB_STAND="07.12.2026"
+RB_BYLINE=f'<p class="byline">Von <a href="impressum.html">Felix Merklinger-Lötzsch</a>, Solovorlagen · Stand: <time datetime="{RB_ISO}">{RB_STAND}</time></p>'
+RB_FAQ=[
+("Ab wann muss ich Umsatzsteuer berechnen, wenn mein Umsatz 2026 über 25.000 Euro liegt?","Ab dem 1. Januar 2027, und zwar für alle Leistungen, die du ab diesem Tag ausführst. Im Jahr 2026 bleibst du Kleinunternehmer, sofern dein Umsatz 2025 höchstens 25.000 Euro betrug und dein Umsatz 2026 nicht über 100.000 Euro steigt. Maßgeblich ist der Gesamtumsatz nach § 19 Abs. 2 UStG, also das Geld, das 2026 für in Deutschland steuerbare Umsätze tatsächlich eingegangen ist."),
+("Muss ich den Wechsel zur Regelbesteuerung beim Finanzamt beantragen?","Nein. Der Wechsel tritt automatisch ein, wenn der Vorjahresumsatz über 25.000 Euro liegt. Kläre aber mit deinem Finanzamt, ob du deine Umsatzsteuer-Voranmeldungen monatlich oder vierteljährlich abgeben sollst, und beantrage bei Bedarf die Besteuerung nach vereinnahmten Entgelten (Ist-Versteuerung)."),
+("Was gilt für eine Leistung aus dem Dezember, die erst im Januar bezahlt wird?","Sie bleibt steuerfrei nach der Kleinunternehmerregelung. Beim Wechsel zum 1. Januar kommt es darauf an, wann du die Leistung ausgeführt hast, nicht wann das Geld eingeht. Die Rechnung schreibst du deshalb noch mit dem Kleinunternehmer-Hinweis."),
+("Bekomme ich die Vorsteuer aus Käufen vor dem Wechsel zurück?","In der Regel nicht. Für Lieferungen und Leistungen, die du noch als Kleinunternehmer erhalten hast, ist der direkte Vorsteuerabzug ausgeschlossen – maßgeblich ist der Zeitpunkt der Lieferung, nicht der Zahlung. Nur über § 15a UStG ist anteilig eine Berichtigung möglich, wenn auf das Wirtschaftsgut mehr als 1.000 Euro Umsatzsteuer entfallen (§ 44 UStDV) – ein Laptop für 1.428 Euro brutto mit 228 Euro Umsatzsteuer gehört nicht dazu."),
+("Muss ich ab 2027 E-Rechnungen ausstellen?","Noch nicht, wenn dein Gesamtumsatz 2026 höchstens 800.000 Euro betrug. Dann darfst du Geschäftskunden 2027 weiter Papier- oder PDF-Rechnungen schicken; für eine PDF-Rechnung braucht es die Zustimmung des Empfängers, die formlos erteilt werden kann. Ab 2028 musst du inländischen Geschäftskunden E-Rechnungen ausstellen, ausgenommen Kleinbetragsrechnungen bis 250 Euro."),
+("Kann ich später wieder Kleinunternehmer werden?","Ja. Liegt dein Gesamtumsatz 2027 – ohne Umsatzsteuer gerechnet – bei höchstens 25.000 Euro und bleibst du 2028 unter 100.000 Euro, bist du 2028 wieder Kleinunternehmer. Das gilt nicht, wenn du freiwillig auf die Kleinunternehmerregelung verzichtet hast: Der Verzicht bindet dich mindestens fünf Kalenderjahre.")]
+rb_url="https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html"
+rb_desc="Über 25.000 € Umsatz 2026? Ab 1.1.2027 gilt die Regelbesteuerung: Rechnungen mit Umsatzsteuer, Preise, Voranmeldung und Vorsteuer – mit Beispiel."
+rb_rows=[("Umsatzsteuer auf Aufträge Januar bis März","7.500&nbsp;€ netto × 19&nbsp;%","1.425,00&nbsp;€"),
+("− Vorsteuer Software-Abo","3 × 59,50&nbsp;€ brutto → 3 × 9,50&nbsp;€","− 28,50&nbsp;€"),
+("− Vorsteuer neuer Monitor (Februar)","357,00&nbsp;€ brutto → 57,00&nbsp;€","− 57,00&nbsp;€")]
+rb_tbl="".join(f"<tr><td>{a}<br><small>{b}</small></td><td style=\"white-space:nowrap\">{c}</td></tr>" for a,b,c in rb_rows)
+rb_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><article class="article">
+<p class="eyebrow"><a href="ratgeber.html">Ratgeber</a> · Umsatzsteuer</p>
+<h1 class="serif">Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt</h1>
+{RB_BYLINE}
+<div class="answer" id="antwort"><p><strong>Die Antwort in Kürze:</strong> Liegt dein Umsatz 2026 über <strong>25.000&nbsp;€</strong>, bist du ab dem <strong>1.&nbsp;Januar&nbsp;2027</strong> kein Kleinunternehmer mehr. Auf Rechnungen für Leistungen, die du ab dann ausführst, weist du in der Regel <strong>Umsatzsteuer</strong> aus (meist 19&nbsp;%), gibst <strong>Umsatzsteuer-Voranmeldungen</strong> ab und darfst im Gegenzug die <strong>Vorsteuer</strong> aus deinen Einkäufen abziehen. Was du im Dezember 2026 noch leistest, bleibt steuerfrei – auch wenn das Geld erst im Januar kommt. Beantragen musst du den Wechsel nicht; er tritt automatisch ein.</p></div>
+<nav class="toc" aria-label="Inhalt"><strong>Inhalt</strong><ol>
+<li><a href="#wann">Wann endet die Kleinunternehmerregelung?</a></li><li><a href="#stichtag">Dezember-Leistung, Januar-Zahlung</a></li>
+<li><a href="#rechnungen">Was muss ab 2027 auf die Rechnung?</a></li><li><a href="#preise">Was passiert mit deinen Preisen?</a></li>
+<li><a href="#voranmeldung">Umsatzsteuer-Voranmeldung</a></li><li><a href="#vorsteuer">Vorsteuer: Was du zurückbekommst</a></li>
+<li><a href="#euer">EÜR und E-Rechnung</a></li><li><a href="#zurueck">Zurück zur Kleinunternehmerregelung?</a></li>
+<li><a href="#checkliste">Checkliste für Dezember und Januar</a></li><li><a href="#beispiel">Beispiel: Maras Webdesign-Studio</a></li><li><a href="#faq">Häufige Fragen</a></li></ol></nav>
+
+<h2 class="serif" id="wann">Wann endet die Kleinunternehmerregelung?</h2>
+<p>Kleinunternehmer ist nach §&nbsp;19&nbsp;Abs.&nbsp;1 UStG, wer im <strong>Vorjahr höchstens 25.000&nbsp;€</strong> Umsatz hatte und im <strong>laufenden Jahr nicht über 100.000&nbsp;€</strong> kommt. Für 2027 heißt das:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Dein Umsatz 2026</th><th>Folge</th></tr>
+<tr><td>bis 25.000&nbsp;€</td><td>2027 weiter Kleinunternehmer, solange du 2027 nicht über 100.000&nbsp;€ kommst</td></tr>
+<tr><td>über 25.000&nbsp;€, höchstens 100.000&nbsp;€</td><td>2026 noch Kleinunternehmer, <strong>ab 1.1.2027 Regelbesteuerung</strong></td></tr>
+<tr><td>über 100.000&nbsp;€</td><td>Regelbesteuerung schon ab dem Umsatz, mit dem du die Grenze 2026 überschritten hast</td></tr></table></div>
+<p>Gezählt wird der <strong>Gesamtumsatz</strong> nach §&nbsp;19&nbsp;Abs.&nbsp;2 UStG: das Geld, das 2026 für in Deutschland steuerbare Umsätze tatsächlich eingegangen ist, ohne Verkäufe von Anlagevermögen. Leistungen an Unternehmen im Ausland zählen meist nicht mit. Im Gründungsjahr gilt eine strengere Regel – Details im Ratgeber <a href="kleinunternehmerregelung-grenzen.html#gruendung">Kleinunternehmerregelung 2026</a>. Wo du gerade stehst, zeigt der kostenlose <a href="grenzen-check.html">Umsatzgrenzen-Check</a>.</p>
+
+<h2 class="serif" id="stichtag">Leistung im Dezember, Geld im Januar: Was gilt?</h2>
+<p>Für die Umsatzgrenze zählt das Zahlungsdatum. Für die Frage, ob eine einzelne Leistung schon mit Umsatzsteuer abgerechnet werden muss, zählt dagegen, <strong>wann du sie ausgeführt hast</strong> (Abschnitt&nbsp;19.7 UStAE):</p>
+<ul><li><strong>Ausgeführt bis 31.12.2026:</strong> steuerfrei als Kleinunternehmer – auch wenn der Kunde erst 2027 zahlt. Die Rechnung bekommt noch den Kleinunternehmer-Hinweis.</li>
+<li><strong>Ausgeführt ab 1.1.2027:</strong> Regelbesteuerung, also Rechnung mit Umsatzsteuer.</li>
+<li><strong>Anzahlung 2026 für eine Leistung, die erst 2027 fertig wird:</strong> Die Leistung unterliegt dann grundsätzlich insgesamt der Regelbesteuerung – auch der angezahlte Teil. Lass die Schlussrechnung prüfen.</li></ul>
+<p>Schreib deshalb auf jede Rechnung rund um den Jahreswechsel das <strong>Leistungsdatum</strong> oder den Leistungszeitraum. Ab 2027 ist es ohnehin Pflicht.</p>
+
+<h2 class="serif" id="rechnungen">Was muss ab 2027 auf deine Rechnungen?</h2>
+<p>Als Kleinunternehmer reichten die vereinfachten Angaben nach §&nbsp;34a UStDV. Ab dem Wechsel gelten die vollen Pflichtangaben nach <strong>§&nbsp;14&nbsp;Abs.&nbsp;4 UStG</strong>:</p>
+<ul><li>vollständiger Name und Anschrift von dir und deinem Kunden</li>
+<li>deine Steuernummer oder Umsatzsteuer-Identifikationsnummer</li>
+<li>Ausstellungsdatum</li>
+<li><strong>fortlaufende, einmalig vergebene Rechnungsnummer</strong> – als Kleinunternehmer freiwillig, jetzt Pflicht</li>
+<li>Menge und Art der Lieferung bzw. Art und Umfang der Leistung</li>
+<li><strong>Zeitpunkt der Leistung</strong> (Leistungsdatum oder -zeitraum)</li>
+<li><strong>Nettobetrag</strong>, aufgeschlüsselt nach Steuersätzen</li>
+<li><strong>Steuersatz und Steuerbetrag</strong> – meist 19&nbsp;%, für bestimmte Leistungen 7&nbsp;%</li>
+<li>im Voraus vereinbarte Entgeltminderungen, zum Beispiel Skonto</li></ul>
+<p>Der Hinweis auf die Kleinunternehmerregelung entfällt für Leistungen ab 2027. Bei <strong>Kleinbetragsrechnungen bis 250&nbsp;€</strong> brutto genügen weiter weniger Angaben: Statt Netto- und Steuerbetrag reichen der Bruttobetrag und der Steuersatz, Angaben zum Kunden sind nicht nötig (§&nbsp;33 UStDV). Für Leistungen an Unternehmen im Ausland gelten eigene Regeln – dort weist du meist keine deutsche Umsatzsteuer aus.</p>
+<p>Wichtig: Weist du Umsatzsteuer aus, schuldest du sie dem Finanzamt – auch auf einer Rechnung für eine Leistung, die du noch bis 31.12.2026 als Kleinunternehmer ausgeführt hast (§&nbsp;14c&nbsp;Abs.&nbsp;2 UStG). Berichtigen lässt sich das nur mit Zustimmung des Finanzamts, wenn der Kunde keine Vorsteuer daraus abgezogen oder sie zurückgezahlt hat.</p>
+
+<h2 class="serif" id="preise">Was passiert mit deinen Preisen?</h2>
+<p>Ab 2027 steckt in jedem Preis Umsatzsteuer, die du ans Finanzamt weitergibst. Wie stark dich das trifft, hängt von deinen Kunden ab:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Kunde</th><th>Auftrag, bisher 2.000&nbsp;€</th></tr>
+<tr><td><strong>Unternehmen</strong> mit Vorsteuerabzug</td><td>Du berechnest 2.000&nbsp;€ + 380&nbsp;€ Umsatzsteuer = <strong>2.380&nbsp;€</strong>. Der Kunde holt sich die 380&nbsp;€ als Vorsteuer zurück – für ihn ändert sich nichts.</td></tr>
+<tr><td><strong>Privatkunde</strong>, Preis wird erhöht</td><td>Er zahlt 2.380&nbsp;€, also 19&nbsp;% mehr als bisher; dir bleiben 2.000&nbsp;€.</td></tr>
+<tr><td><strong>Privatkunde</strong>, Preis bleibt bei 2.000&nbsp;€</td><td>Darin stecken 319,33&nbsp;€ Umsatzsteuer; dir bleiben nur <strong>1.680,67&nbsp;€</strong>.</td></tr></table></div>
+<p>Prüfe auch laufende Verträge und Abos: Ist dort ein fester Preis ohne den Zusatz „zuzüglich Umsatzsteuer“ vereinbart, gilt er in der Regel als Bruttopreis – dann zahlst du die Umsatzsteuer aus dem bisherigen Betrag. Sprich solche Kunden frühzeitig an. Wie du deinen Preis neu kalkulierst, zeigt der Ratgeber <a href="stundensatz-berechnen.html">Stundensatz berechnen</a>.</p>
+
+<h2 class="serif" id="voranmeldung">Umsatzsteuer-Voranmeldung: monatlich oder vierteljährlich?</h2>
+<p>Als Regelunternehmer meldest du die Umsatzsteuer laufend elektronisch über ELSTER an und zahlst sie bis zum <strong>10.&nbsp;Tag nach Ablauf des Voranmeldungszeitraums</strong> (§&nbsp;18&nbsp;Abs.&nbsp;1 UStG). Fällt der 10. auf ein Wochenende oder einen Feiertag, verschiebt sich die Frist auf den nächsten Werktag.</p>
+<ul><li><strong>Rhythmus:</strong> Nach §&nbsp;18&nbsp;Abs.&nbsp;2 UStG ist der Voranmeldungszeitraum grundsätzlich das Kalendervierteljahr; lag die Umsatzsteuer des Vorjahres über 9.000&nbsp;€, der Monat. Bei höchstens 2.000&nbsp;€ kann das Finanzamt dich von Voranmeldungen befreien. Weil du 2026 als Kleinunternehmer keine Umsatzsteuer gezahlt hast, kläre mit deinem Finanzamt, welcher Rhythmus für dich gilt.</li>
+<li><strong>Dauerfristverlängerung:</strong> Auf Antrag verschiebt sich jede Frist um einen Monat (§&nbsp;46 UStDV). Wer monatlich anmeldet, leistet dafür eine Sondervorauszahlung von einem Elftel der Summe der Vorauszahlungen des Vorjahres (§&nbsp;47 UStDV) – als ehemaliger Kleinunternehmer frag beim Finanzamt nach, wie sie für dich berechnet wird.</li>
+<li><strong>Ist-Versteuerung:</strong> Lag dein Gesamtumsatz im Vorjahr bei höchstens 800.000&nbsp;€, kannst du beantragen, die Umsatzsteuer erst abzuführen, wenn der Kunde bezahlt hat (§&nbsp;20 UStG). Sonst entsteht sie schon mit Ablauf des Zeitraums, in dem du die Leistung ausgeführt hast, und ist mit der Voranmeldung zu zahlen – auch wenn das Geld noch fehlt.</li>
+<li><strong>Erst 2026 gegründet?</strong> Ab 2027 gilt wieder: Im Gründungsjahr und im Folgejahr ist der Monat der Voranmeldungszeitraum (§&nbsp;18&nbsp;Abs.&nbsp;2 Satz&nbsp;4 UStG).</li>
+<li><strong>Jahreserklärung:</strong> Für 2027 gibst du zusätzlich eine Umsatzsteuer-Jahreserklärung ab.</li></ul>
+<p>Leg die vereinnahmte Umsatzsteuer am besten sofort auf ein eigenes Konto. Sie gehört nicht dir und kommt zur <a href="steuerruecklage-berechnen.html">Rücklage für die Einkommensteuer</a> noch hinzu.</p>
+
+<h2 class="serif" id="vorsteuer">Vorsteuer: Was du ab 2027 zurückbekommst</h2>
+<p>Der Vorteil der Regelbesteuerung: Die Umsatzsteuer auf deine betrieblichen Einkäufe ziehst du als <strong>Vorsteuer</strong> von deiner Umsatzsteuer ab – vorausgesetzt, du hast eine ordnungsgemäße Rechnung. Das gilt aber nur für Lieferungen und Leistungen, die du <strong>nach dem Wechsel</strong> beziehst:</p>
+<ul><li>Für Käufe aus deiner Zeit als Kleinunternehmer ist der direkte Vorsteuerabzug ausgeschlossen – auch aus Anzahlungen und auch dann, wenn der Wechsel schon absehbar war (BMF-Schreiben vom 10.11.2025). Maßgeblich ist, wann du die Lieferung oder Leistung erhältst, nicht wann du bezahlst.</li>
+<li>Nur über §&nbsp;15a UStG ist anteilig eine Berichtigung möglich, und zwar nur, wenn auf das Wirtschaftsgut <strong>mehr als 1.000&nbsp;€ Umsatzsteuer</strong> entfallen (§&nbsp;44&nbsp;Abs.&nbsp;1 UStDV) – bei 19&nbsp;% also ab einem Kaufpreis von mehr als rund 6.263&nbsp;€ brutto.</li>
+<li>Steht eine größere Anschaffung an, kann es sich daher lohnen, sie dir erst ab Januar 2027 liefern zu lassen – nur die Zahlung zu verschieben reicht nicht. Der Betriebsausgabenabzug fällt dann allerdings erst ins Jahr 2027.</li></ul>
+
+<h2 class="serif" id="euer">Was ändert sich in der EÜR – und bei der E-Rechnung?</h2>
+<p>In der <a href="euer-kleinunternehmer.html">Einnahmen-Überschuss-Rechnung</a> zählt weiter das Zahlungsdatum. Neu ist: Die Umsatzsteuer, die deine Kunden zahlen, ist eine Betriebseinnahme; die Umsatzsteuer, die du ans Finanzamt überweist, und die Vorsteuer auf deine Einkäufe sind Betriebsausgaben. Über die Jahre gesehen verändert die Umsatzsteuer deinen Gewinn nicht; im einzelnen Jahr kann es durch Zahlungen über den Jahreswechsel Verschiebungen geben. Erstattet dir das Finanzamt Umsatzsteuer, ist das wieder eine Betriebseinnahme.</p>
+<p>Bei der <a href="e-rechnung-kleinunternehmer.html#grenze">E-Rechnung</a> entfällt mit dem Wechsel die Ausnahme für Kleinunternehmer. War dein Gesamtumsatz 2026 nicht höher als 800.000&nbsp;€, darfst du Geschäftskunden 2027 aber weiter Papier- oder PDF-Rechnungen schicken (PDF mit Zustimmung des Empfängers). Ab 2028 musst du inländischen Geschäftskunden E-Rechnungen ausstellen; Kleinbetragsrechnungen bis 250&nbsp;€ sind ausgenommen. Rechnungen an Privatkunden betrifft das nicht.</p>
+
+<h2 class="serif" id="zurueck">Kannst du wieder Kleinunternehmer werden?</h2>
+<p>Ja. Die Prüfung läuft jedes Jahr neu: Liegt dein Gesamtumsatz 2027 – jetzt <strong>ohne die Umsatzsteuer</strong> gerechnet – bei höchstens 25.000&nbsp;€ und bleibst du 2028 unter 100.000&nbsp;€, bist du 2028 wieder Kleinunternehmer. Das gilt nicht, wenn du freiwillig auf die Regelung verzichtet hast: Der Verzicht bindet dich mindestens fünf Kalenderjahre (§&nbsp;19&nbsp;Abs.&nbsp;3 UStG). Beim Wechsel zurück kann für teure Anlagegüter, bei denen du Vorsteuer abgezogen hast, eine Berichtigung zu deinen Lasten fällig werden (§&nbsp;15a UStG, ab mehr als 1.000&nbsp;€ Vorsteuer).</p>
+
+<h2 class="serif" id="checkliste">Checkliste für Dezember und Januar</h2>
+<ol><li><strong>Umsatz 2026 prüfen:</strong> Zahlungseingänge 2026 ohne Anlageverkäufe und ohne nicht in Deutschland steuerbare Auslandsumsätze – liegen sie über 25.000&nbsp;€?</li>
+<li><strong>Dezember-Leistungen abschließen:</strong> Rechnungen über Leistungen bis 31.12. noch mit Kleinunternehmer-Hinweis und Leistungsdatum schreiben.</li>
+<li><strong>Rechnungsvorlage umstellen:</strong> fortlaufende Nummer, Leistungsdatum, Nettobetrag, Steuersatz und Steuerbetrag.</li>
+<li><strong>Preise festlegen</strong> und Stammkunden informieren, vor allem bei laufenden Verträgen.</li>
+<li><strong>Mit dem Finanzamt klären:</strong> Voranmeldungsrhythmus, bei Bedarf Ist-Versteuerung und Dauerfristverlängerung beantragen.</li>
+<li><strong>Steuerkonto einrichten</strong> und die Umsatzsteuer bei jedem Zahlungseingang beiseitelegen.</li>
+<li><strong>Größere Anschaffungen planen:</strong> Vorsteuer gibt es erst für Lieferungen und Leistungen ab 1.1.2027 – nur die Zahlung zu verschieben reicht nicht.</li></ol>
+
+<h2 class="serif" id="beispiel">Beispiel: Maras Webdesign-Studio</h2>
+<p><strong>Mara</strong> ist seit 2023 selbstständige Webdesignerin. 2025 lag ihr Umsatz bei 21.300&nbsp;€, 2026 ist sie also Kleinunternehmerin. Bis Ende 2026 gehen 28.400&nbsp;€ auf ihrem Konto ein – damit ist sie ab dem <strong>1.&nbsp;Januar&nbsp;2027</strong> Regelunternehmerin.</p>
+<ul><li><strong>Dezember:</strong> Ein Website-Relaunch wird am 14.12.2026 abgenommen, der Kunde zahlt die 1.800&nbsp;€ am 11.1.2027. Die Leistung bleibt steuerfrei; Mara schreibt die Rechnung mit Kleinunternehmer-Hinweis.</li>
+<li><strong>Laptop:</strong> Im November 2026 hat sie einen Laptop für 1.428&nbsp;€ brutto gekauft. Die enthaltenen 228&nbsp;€ Umsatzsteuer bekommt sie nicht zurück; für eine Berichtigung liegt der Betrag unter der Grenze von 1.000&nbsp;€.</li>
+<li><strong>Preise:</strong> Ihre Kunden sind überwiegend Unternehmen. Ihr Website-Paket kostet weiter 2.000&nbsp;€ netto, auf der Rechnung stehen jetzt 2.380&nbsp;€.</li>
+<li><strong>Finanzamt:</strong> Mara beantragt die Ist-Versteuerung; das Finanzamt legt eine vierteljährliche Abgabe fest.</li></ul>
+<p>Im ersten Quartal 2027 bezahlen ihre Kunden Aufträge aus 2027 über 7.500&nbsp;€ netto:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Posten und Rechnung</th><th>Betrag</th></tr>{rb_tbl}
+<tr><td><strong>Zahllast 1.&nbsp;Quartal 2027</strong></td><td style="white-space:nowrap"><strong>1.339,50&nbsp;€</strong></td></tr></table></div>
+<p>Die Voranmeldung ist bis 10.&nbsp;April&nbsp;2027 fällig; weil das ein Samstag ist, reicht Montag, der 12.&nbsp;April. Die 1.800&nbsp;€ aus der Dezember-Rechnung gehören nicht in die Voranmeldung, weil die Leistung noch steuerfrei war.</p>
+
+<div class="cta"><h3>Wo stehst du mit deinem Umsatz 2026?</h3><p>Der kostenlose Umsatzgrenzen-Check zeigt in Sekunden, ob du 2027 noch Kleinunternehmer bist. Wer nah an der Grenze arbeitet, behält sie mit dem <a href="cockpit.html" style="color:#fff">Kleinunternehmer-Cockpit</a> laufend im Blick: Die Excel-Vorlage zeigt mit einer Ampel, wie viel der 100.000&#8209;€&#8209;Grenze ausgeschöpft ist, rechnet aufs Jahr hoch und warnt vor der 25.000&#8209;€&#8209;Grenze fürs Folgejahr. Hinweis: Unser Rechnungs-Generator ist für Kleinunternehmer-Rechnungen gemacht und weist keine Umsatzsteuer aus.</p><a class="btn" href="grenzen-check.html">Umsatzgrenzen-Check starten</a></div>
+
+<h2 class="serif" id="faq">Häufige Fragen</h2>
+<div class="faq" style="max-width:none">{faq_html(RB_FAQ)}</div>
+
+<h2 class="serif">Quellen</h2>
+{sources([("§ 19 UStG – Besteuerung der Kleinunternehmer (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustg_1980/__19.html"),
+("§ 14 UStG – Ausstellung von Rechnungen (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustg_1980/__14.html"),
+("§ 18 UStG – Besteuerungsverfahren, Voranmeldung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustg_1980/__18.html"),
+("§ 20 UStG – Berechnung der Steuer nach vereinnahmten Entgelten (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustg_1980/__20.html"),
+("§ 44 UStDV – Vereinfachungen bei der Berichtigung des Vorsteuerabzugs (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustdv_1980/__44.html"),
+("§ 33 UStDV – Rechnungen über Kleinbeträge (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustdv_1980/__33.html"),
+("§ 47 UStDV – Sondervorauszahlung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/ustdv_1980/__47.html"),
+("BMF-Schreiben vom 10.11.2025: Vorsteuerabzug beim Übergang zur Regelbesteuerung (Bericht Otto Schmidt Verlag)","https://www.otto-schmidt.de/news/steuerrecht/vorsteuerabzug-aus-einem-leistungsbezug-vor-dem-ubergang-des-unternehmers-zur-regelbesteuerung-bzw-kleinunternehmerregelung-nach-19-ustg-2025-11-13.html"),
+("BMF-Schreiben vom 18.03.2025: Sonderregelung für Kleinunternehmer, Abschnitt 19.7 UStAE – Wechsel der Besteuerungsform (bundesfinanzministerium.de)","https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-03-18-sonderregelung-kleinunternehmer.pdf?__blob=publicationFile")])}
+{DISCL}
+</article></div>"""
+rb_head=EXTRA_CSS+ld(article_ld("Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt",rb_desc,rb_url,RB_ISO))+ld(faq_ld(RB_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Regelbesteuerung ab 2027","https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html")]))
+page("Über 25.000 € Umsatz? Regelbesteuerung 2027 | Solovorlagen",rb_desc,rb_body,"regelbesteuerung-kleinunternehmer.html",rb_head)
+
 exec(open(os.path.join(HERE,"tools.py")).read())
 
 # ---------------- Ratgeber-Übersicht ----------------
@@ -988,16 +1115,17 @@ rg_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><div 
 <a class="pcard" href="nebengewerbe-anmelden.html"><div class="pbody"><h3>Nebengewerbe anmelden 2026: Ablauf, Kosten und Steuern</h3><p>Gewerbeamt und Fragebogen, Gewerbe oder freiberuflich, Kleinunternehmerregelung, 410-€-Grenze, Krankenversicherung und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="e-rechnung-kleinunternehmer.html"><div class="pbody"><h3>E-Rechnung für Kleinunternehmer: Was 2027 und 2028 gilt</h3><p>Ausstellen keine Pflicht, Empfangen schon: PDF oder XRechnung, Zeitplan bis 2028, Aufbewahrung und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="jahresende-checkliste-kleinunternehmer.html"><div class="pbody"><h3>Jahresende-Checkliste 2026 für Selbstständige und Kleinunternehmer</h3><p>Umsatzgrenze prüfen, Ausgaben vorziehen, Anschaffungen im Dezember, Vorauszahlung und welche Belege ab 2027 weg dürfen.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
+<a class="pcard" href="regelbesteuerung-kleinunternehmer.html"><div class="pbody"><h3>Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt</h3><p>Stichtag, Rechnungen mit Umsatzsteuer, Preise, Voranmeldung, Vorsteuer, E-Rechnung, Checkliste und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="fahrtkosten-absetzen-selbststaendige.html"><div class="pbody"><h3>Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt</h3><p>0,30 € je km für Kundenfahrten, 0,38 € Entfernungspauschale zur Betriebsstätte, Homeoffice, Nachweis, 50-%-Grenze und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 </div>
 <h2 class="serif" id="rechner">Kostenlose Rechner</h2>
 <div class="grid2">{rc_cards}</div>
 </div></div>"""
-page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige: Kleinunternehmerregelung 2026, Nebengewerbe, Stundensatz, Steuerrücklage, EÜR, E-Rechnung, Homeoffice-Pauschale, Fahrtkosten, Jahresende-Checkliste und kostenlose Rechner – Umsatzgrenzen-Check, Rechnungstext, GWG und Fahrtkosten.",rg_body,"ratgeber.html",EXTRA_CSS)
+page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige und Kleinunternehmer: Umsatzgrenzen, Regelbesteuerung 2027, EÜR, E-Rechnung, Fahrtkosten, Steuerrücklage – plus kostenlose Rechner.",rg_body,"ratgeber.html",EXTRA_CSS)
 
 # ---------------- sitemap, robots, llms.txt ----------------
-urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","fahrtkosten-absetzen-selbststaendige.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
-open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{FA_ISO if u in ("fahrtkosten-absetzen-selbststaendige.html","ratgeber.html") else JE_ISO if u=="jahresende-checkliste-kleinunternehmer.html" else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
+urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","fahrtkosten-absetzen-selbststaendige.html","regelbesteuerung-kleinunternehmer.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
+open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{RB_ISO if u in ("regelbesteuerung-kleinunternehmer.html","ratgeber.html","kleinunternehmerregelung-grenzen.html") else FA_ISO if u=="fahrtkosten-absetzen-selbststaendige.html" else JE_ISO if u=="jahresende-checkliste-kleinunternehmer.html" else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\n\nSitemap: https://solovorlagen.de/sitemap.xml\n")
 open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 > Excel-Vorlagen und Ratgeber für Selbstständige und Kleinunternehmer in Deutschland (Stand 2026). Betreiber: Felix Merklinger-Lötzsch, Aßlar.
@@ -1012,6 +1140,7 @@ open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 - [E-Rechnung für Kleinunternehmer](https://solovorlagen.de/e-rechnung-kleinunternehmer.html): Kleinunternehmer müssen keine E-Rechnungen ausstellen (§ 34a UStDV: stets sonstige Rechnung erlaubt, unbefristet), müssen sie aber seit 1.1.2025 empfangen können (E-Mail-Postfach reicht); E-Rechnung = strukturiertes Format nach EN 16931 (XRechnung, ZUGFeRD ab 2.0.1 außer MINIMUM/BASIC-WL), PDF = sonstige Rechnung; Zeitplan § 27 Abs. 38 UStG: 2027 Pflicht bei Vorjahresumsatz über 800.000 €, ab 2028 für alle B2B im Inland (Ausnahme Kleinbetragsrechnungen bis 250 €); Privatkunden nicht betroffen; Aufbewahrung 8 Jahre (§ 14b UStG), strukturierter Teil unverändert; Beispiel Übersetzerin 22.500 € Umsatz.
 - [Jahresende-Checkliste 2026 für Kleinunternehmer](https://solovorlagen.de/jahresende-checkliste-kleinunternehmer.html): Umsatz 2026 nach vereinnahmten Entgelten prüfen (über 25.000 € → ab 1.1.2027 Regelbesteuerung, § 19 UStG; Anlagevermögen-Verkäufe zählen nicht); EÜR nach Zahlungsdatum (§ 11 EStG), Ausgaben im Dezember bezahlt = Betriebsausgabe 2026, Ausnahme 10-Tage-Regel für regelmäßig wiederkehrende Zahlungen; Anschaffungen im Dezember: GWG bis 800 € netto voll, Computer/Software voll (bei Sammelposten Computer 250,01–1.000 € netto dort), Jahr der Lieferung zählt, lineare AfA nur 1/12 (§ 7 Abs. 1 Satz 4 EStG); ESt-Vorauszahlung 10.12. (§ 37 EStG); Homeoffice 6 €/Tag max. 1.260 €, Fahrten 0,30 €/km bzw. 0,38 €; Aufbewahrung § 147 AO: Buchungsbelege 8 Jahre (ab 1.1.2027 vernichtbar: 2018 und früher), Aufzeichnungen 10 Jahre (2016 und früher), Geschäftsbriefe 6 Jahre (2020 und früher), nicht solange für Steuern mit offener Festsetzungsfrist von Bedeutung (z. B. Kaufbelege noch abgeschriebener Anlagegüter); Beispiel Fotografin 23.500 € Umsatz, Dezember-Ausgaben 1.934,33 €.
 - [Fahrtkosten absetzen als Selbstständiger 2026](https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html): betriebliche Fahrten mit Pkw im Privatvermögen 0,30 € je gefahrenem km (Motorrad/Roller 0,20 €), kein Höchstbetrag; Wohnung–erste Betriebsstätte Entfernungspauschale 0,38 € je vollem km einfache Strecke ab km 1, einmal pro Arbeitstag (§ 4 Abs. 5 Satz 1 Nr. 6 i. V. m. § 9 EStG), Höchstbetrag 4.500 € nicht bei eigenem Pkw; häusliches Arbeitszimmer ist keine Betriebsstätte (BMF 23.12.2014) → Kundenfahrten aus dem Homeoffice 0,30 €/km; dauerhafte Tätigkeit beim Kunden kann erste Betriebsstätte sein (unbefristet oder voraussichtlich mehr als 48 Monate); Parkgebühren/Maut bei betrieblichen Fahrten zusätzlich, ÖPNV tatsächliche Kosten, Verpflegung 14 € ab mehr als 8 Stunden; Nachweis Datum/Ziel/Anlass/km; 50-%-Grenze (unter 10 % Privatvermögen, 10–50 % Wahlrecht, über 50 % Betriebsvermögen mit tatsächlichen Kosten); Beispiel Grafikdesignerin 1.470,30 € Fahrtkosten.
+- [Kleinunternehmergrenze überschritten: Regelbesteuerung ab 2027](https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html): Umsatz 2026 über 25.000 € (vereinnahmt, § 19 Abs. 2 UStG) → ab 1.1.2027 Regelbesteuerung; über 100.000 € sofort; maßgeblich für die einzelne Leistung ist der Zeitpunkt der Ausführung (Abschnitt 19.7 UStAE): Leistung im Dezember 2026, Zahlung 2027 bleibt steuerfrei; Rechnungen ab 2027 mit Pflichtangaben nach § 14 Abs. 4 UStG (fortlaufende Nummer, Leistungszeitpunkt, Netto, Steuersatz, Steuerbetrag), Kleinbetragsrechnung bis 250 € (§ 33 UStDV), § 14c UStG; Preise B2B netto unverändert, Privatkunden +19 % oder weniger Netto (2.000 € brutto → 1.680,67 €); Voranmeldung bis 10. Tag nach Zeitraum, vierteljährlich/monatlich über 9.000 € Vorjahressteuer, Rhythmus mit Finanzamt klären, Dauerfristverlängerung (§ 46/47 UStDV), Ist-Versteuerung bis 800.000 € (§ 20 UStG); Vorsteuer nur für Leistungen nach dem Wechsel, § 15a-Berichtigung nur bei mehr als 1.000 € Vorsteuer (§ 44 UStDV); EÜR mit Umsatzsteuer als Einnahme/Ausgabe; E-Rechnung 2027 noch Papier/PDF bei Umsatz 2026 bis 800.000 €, ab 2028 Pflicht B2B; Rückkehr zur Kleinunternehmerregelung bei Umsatz 2027 bis 25.000 € netto (Verzicht bindet 5 Jahre); Beispiel Webdesignerin 28.400 € Umsatz 2026, Zahllast Q1 2027 1.339,50 €.
 
 ## Werkzeuge
 - [Umsatzgrenzen-Check 2026](https://solovorlagen.de/grenzen-check.html): kostenloser Online-Rechner zur Kleinunternehmergrenze.

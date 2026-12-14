@@ -95,7 +95,7 @@ rt_body = f"""<div class="wrap" style="padding-top:40px;padding-bottom:24px">
 <h2 class="serif">Häufige Fragen zur Kleinunternehmer-Rechnung</h2>
 {faq_html(RT_FAQ)}
 <h3>Quellen</h3>{sources([("§ 34a UStDV – Rechnungen von Kleinunternehmern","https://www.gesetze-im-internet.de/ustdv_1980/__34a.html"),("§ 33 UStDV – Rechnungen über Kleinbeträge","https://www.gesetze-im-internet.de/ustdv_1980/__33.html"),("§ 19 UStG – Besteuerung der Kleinunternehmer","https://dejure.org/gesetze/UStG/19.html")])}
-<p style="margin-top:24px">Mehr dazu: <a href="kleinunternehmerregelung-grenzen.html">Kleinunternehmerregelung 2026 – alle Grenzen und Regeln</a> · <a href="grenzen-check.html">Umsatzgrenzen-Check</a></p>
+<p style="margin-top:24px">Mehr dazu: <a href="kleinunternehmerregelung-grenzen.html">Kleinunternehmerregelung 2026 – alle Grenzen und Regeln</a> · <a href="grenzen-check.html">Umsatzgrenzen-Check</a> · <a href="zahlungserinnerung-mahnung-selbststaendige.html">Kunde zahlt nicht? Zahlungserinnerung und Mahnung</a></p>
 {DISCL}
 </div></section>
 <script>

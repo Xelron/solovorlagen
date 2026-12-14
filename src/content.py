@@ -1100,6 +1100,140 @@ rb_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><arti
 rb_head=EXTRA_CSS+ld(article_ld("Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt",rb_desc,rb_url,RB_ISO))+ld(faq_ld(RB_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Regelbesteuerung ab 2027","https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html")]))
 page("Über 25.000 € Umsatz? Regelbesteuerung 2027 | Solovorlagen",rb_desc,rb_body,"regelbesteuerung-kleinunternehmer.html",rb_head)
 
+# ---------------- Ratgeber: Zahlungserinnerung, Mahnung, Verzugszinsen ----------------
+ZM_ISO="2026-12-14"; ZM_STAND="14.12.2026"
+ZM_BYLINE=f'<p class="byline">Von <a href="impressum.html">Felix Merklinger-Lötzsch</a>, Solovorlagen · Stand: <time datetime="{ZM_ISO}">{ZM_STAND}</time></p>'
+ZM_FAQ=[
+("Ab wann ist ein Kunde mit der Zahlung in Verzug?","Entweder mit Zugang deiner Mahnung nach Fälligkeit (setzt du darin eine Frist, mit deren Ablauf), ohne Mahnung an einem vereinbarten Zahlungstermin oder spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 BGB). Bei Privatkunden gilt die 30-Tage-Regel nur, wenn du in der Rechnung ausdrücklich darauf hingewiesen hast."),
+("Muss ich vor einer Mahnung eine Zahlungserinnerung schicken?","Nein. Eine Zahlungserinnerung ist eine Höflichkeit, kein gesetzlicher Schritt. Rechtlich reicht eine einzige eindeutige Zahlungsaufforderung nach Fälligkeit; auch eine freundlich formulierte Erinnerung kann als Mahnung wirken, wenn sie klar zur Zahlung auffordert. Drei Mahnstufen schreibt kein Gesetz vor."),
+("Wie hoch sind die Verzugszinsen 2026?","Der Basiszinssatz beträgt seit 1. Juli 2026 1,52 Prozent. Gegenüber Unternehmen sind es 9 Prozentpunkte darüber, also 10,52 Prozent im Jahr, gegenüber Privatkunden 5 Prozentpunkte darüber, also 6,52 Prozent. Der Basiszinssatz wird zum 1. Januar und 1. Juli neu festgelegt."),
+("Darf ich Mahngebühren verlangen?","Nur, wenn der Kunde schon in Verzug ist, und nur in Höhe deiner tatsächlichen Kosten wie Porto und Material, nicht für deine Arbeitszeit. Die Mahnung, die den Verzug erst auslöst, bezahlt der Kunde nicht. Gegenüber Unternehmen steht dir ab Verzug zusätzlich eine Pauschale von 40 Euro zu (§ 288 Abs. 5 BGB)."),
+("Wann verjährt eine offene Rechnung?","In der Regel nach drei Jahren, gerechnet ab dem Ende des Jahres, in dem die Forderung entstanden ist (§§ 195, 199 BGB). Eine Forderung aus 2023 verjährt also mit Ablauf des 31. Dezember 2026. Eine Mahnung stoppt die Verjährung nicht, ein gerichtlicher Mahnbescheid schon – der Antrag muss bis zum Fristende beim Mahngericht eingehen."),
+("Muss ich als Kleinunternehmer auf Verzugszinsen Umsatzsteuer berechnen?","Nein. Verzugszinsen und die 40-Euro-Pauschale sind Schadensersatz und keine Bezahlung einer Leistung, deshalb fällt darauf keine Umsatzsteuer an – auch nicht für Regelunternehmer. In der Einnahmen-Überschuss-Rechnung sind sie aber Betriebseinnahmen, sobald das Geld eingeht.")]
+zm_url="https://solovorlagen.de/zahlungserinnerung-mahnung-selbststaendige.html"
+zm_desc="Kunde zahlt nicht? Ab wann er in Verzug ist, Muster für Zahlungserinnerung und Mahnung, Verzugszinsen 2026, 40-€-Pauschale und Verjährung."
+zm_rows=[("Rechnung, zugegangen am 7.&nbsp;September","fällig sofort, kein Zahlungsziel vereinbart","1.500,00&nbsp;€"),
+("+ Verzugszinsen für 60 Tage","1.500&nbsp;€ × 10,52&nbsp;% × 60 ÷ 365","25,94&nbsp;€"),
+("+ Pauschale für Firmenkunden","§&nbsp;288&nbsp;Abs.&nbsp;5 BGB","40,00&nbsp;€")]
+zm_tbl="".join(f"<tr><td>{a}<br><small>{b}</small></td><td style=\"white-space:nowrap\">{c}</td></tr>" for a,b,c in zm_rows)
+zm_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><article class="article">
+<p class="eyebrow"><a href="ratgeber.html">Ratgeber</a> · Rechnungen</p>
+<h1 class="serif">Kunde zahlt nicht: Zahlungserinnerung, Mahnung und Verzugszinsen</h1>
+{ZM_BYLINE}
+<div class="answer" id="antwort"><p><strong>Die Antwort in Kürze:</strong> Zahlt ein Kunde nicht, schickst du nach Fälligkeit eine <strong>Mahnung</strong> mit klarer Frist – eine Zahlungserinnerung vorab ist freundlich, aber nicht vorgeschrieben. In <strong>Verzug</strong> ist der Kunde mit Zugang der Mahnung (setzt du darin eine Frist, mit deren Ablauf), ohne Mahnung an einem vereinbarten Zahlungstermin oder spätestens <strong>30&nbsp;Tage</strong> nach Fälligkeit und Zugang der Rechnung (bei Privatkunden nur mit Hinweis darauf in der Rechnung). Ab dann kannst du <strong>Verzugszinsen</strong> verlangen: 2026 gegenüber Firmen 10,52&nbsp;%, gegenüber Privatkunden 6,52&nbsp;% im Jahr, bei Firmen zusätzlich <strong>40&nbsp;€ Pauschale</strong>. Wichtig zum Jahresende: Forderungen aus 2023 verjähren in der Regel am <strong>31.&nbsp;Dezember&nbsp;2026</strong>.</p></div>
+<nav class="toc" aria-label="Inhalt"><strong>Inhalt</strong><ol>
+<li><a href="#faellig">Wann ist die Rechnung fällig?</a></li><li><a href="#verzug">Ab wann ist der Kunde in Verzug?</a></li>
+<li><a href="#erinnerung">Zahlungserinnerung oder Mahnung?</a></li><li><a href="#muster">Muster zum Anpassen</a></li>
+<li><a href="#zinsen">Verzugszinsen und 40-€-Pauschale</a></li><li><a href="#kosten">Mahngebühren: Was erlaubt ist</a></li>
+<li><a href="#mahnbescheid">Wenn gar nichts kommt: Mahnbescheid</a></li><li><a href="#verjaehrung">Verjährung: Rechnungen aus 2023</a></li>
+<li><a href="#steuer">Offene Rechnungen in EÜR und Umsatzgrenze</a></li><li><a href="#beispiel">Beispiel: Jonas’ Textauftrag</a></li><li><a href="#faq">Häufige Fragen</a></li></ol></nav>
+
+<h2 class="serif" id="faellig">Wann ist die Rechnung fällig?</h2>
+<p>Habt ihr nichts vereinbart, ist dein Geld <strong>sofort fällig</strong>, sobald du geleistet hast (§&nbsp;271 BGB) – bei einem Werk wie einer Website, einem Logo oder einem Text in der Regel mit der Abnahme. Ein Zahlungsziel wie „zahlbar innerhalb von 14&nbsp;Tagen“ ist am wirksamsten, wenn du es vorher mit dem Kunden vereinbarst, etwa im Angebot, in der Auftragsbestätigung oder im Vertrag. Steht es nur auf der Rechnung, bist du selbst daran gebunden: Mahnen kannst du erst nach Ablauf dieser Frist. Automatischen Verzug ohne Mahnung löst ein solches einseitiges Zahlungsziel aber nicht aus.</p>
+<p>Ob du Kleinunternehmer bist oder nicht, spielt für Fälligkeit, Verzug und Mahnung keine Rolle – das regelt das Zivilrecht (BGB), nicht das Steuerrecht.</p>
+
+<h2 class="serif" id="verzug">Ab wann ist der Kunde in Verzug?</h2>
+<p>Erst ab Verzug kannst du Zinsen und Kosten verlangen. Nach §&nbsp;286 BGB tritt er auf einem von drei Wegen ein:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Weg</th><th>Verzug ab</th></tr>
+<tr><td><strong>Mahnung</strong> nach Fälligkeit</td><td>Zugang der Mahnung, bei gesetzter Frist deren Ablauf (§&nbsp;286&nbsp;Abs.&nbsp;1)</td></tr>
+<tr><td><strong>Vereinbarter Termin</strong>, z.&nbsp;B. „Zahlung bis 15.1.“ oder „14&nbsp;Tage nach Lieferung“</td><td>Ablauf des Termins, ohne Mahnung (§&nbsp;286&nbsp;Abs.&nbsp;2)</td></tr>
+<tr><td><strong>30-Tage-Regel</strong></td><td>spätestens 30&nbsp;Tage nach Fälligkeit und Zugang der Rechnung (§&nbsp;286&nbsp;Abs.&nbsp;3) – bei Privatkunden nur, wenn die Rechnung darauf besonders hinweist</td></tr></table></div>
+<p>Für Rechnungen an Privatkunden lohnt sich deshalb ein Satz wie: <em>„Zahlen Sie nicht innerhalb von 30&nbsp;Tagen nach Fälligkeit und Zugang dieser Rechnung, kommen Sie ohne weitere Mahnung in Verzug (§&nbsp;286&nbsp;Abs.&nbsp;3 BGB).“</em> (Duzt du deine Kunden, passt du die Anrede an.) Bei Firmenkunden gilt die 30-Tage-Regel auch ohne Hinweis. Eine Mahnung kann den Verzug früher auslösen – aber erst nach Fälligkeit; eine Mahnung vor Fälligkeit wirkt nicht. Setzt du in der Mahnung eine Zahlungsfrist, beginnt der Verzug in der Regel erst mit deren Ablauf.</p>
+
+<h2 class="serif" id="erinnerung">Zahlungserinnerung oder Mahnung?</h2>
+<p>Rechtlich gibt es nur die <strong>Mahnung</strong>: eine eindeutige Aufforderung an den Kunden, die fällige Rechnung zu bezahlen. Eine besondere Form oder ein bestimmtes Wort schreibt das Gesetz nicht vor; eine E-Mail genügt, solange du den Zugang belegen kannst. Auch eine höflich formulierte „Zahlungserinnerung“ kann deshalb eine Mahnung sein, wenn sie klar zur Zahlung auffordert.</p>
+<p>In der Praxis hat sich ein Ablauf in Stufen bewährt, weil die meisten Kunden einfach etwas übersehen haben:</p>
+<ol><li><strong>Zahlungserinnerung</strong> kurz nach Fälligkeit: freundlich, mit Rechnungsnummer, Betrag und neuer Frist von etwa 7 bis 14&nbsp;Tagen.</li>
+<li><strong>Mahnung</strong> nach Ablauf der Frist: sachlich, mit Hinweis auf Verzug, Verzugszinsen und – bei Firmen – die 40-€-Pauschale.</li>
+<li><strong>Letzte Mahnung</strong> mit kurzer Frist und Ankündigung des gerichtlichen Mahnverfahrens.</li></ol>
+<p>Drei Stufen sind keine Pflicht. Du kannst auch direkt nach der ersten erfolglosen Mahnung einen Mahnbescheid beantragen.</p>
+
+<h2 class="serif" id="muster">Muster: Zahlungserinnerung und Mahnung</h2>
+<p><strong>Zahlungserinnerung</strong> (Platzhalter in eckigen Klammern anpassen):</p>
+<div class="pre" style="white-space:pre-wrap;background:#F6F7F4;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-wrap:anywhere">Betreff: Zahlungserinnerung zu Rechnung [Nr.] vom [Datum]
+
+Hallo [Name],
+
+sicher ist es im Alltag untergegangen: Für meine Rechnung [Nr.] vom [Datum] über [Betrag]&nbsp;€ habe ich noch keinen Zahlungseingang gefunden. Bitte überweise den Betrag bis zum [Datum] auf das in der Rechnung angegebene Konto.
+
+Falls du schon bezahlt hast, betrachte diese Nachricht bitte als gegenstandslos.
+
+Viele Grüße
+[Dein Name]</div>
+<p><strong>Mahnung</strong> an einen Firmenkunden:</p>
+<div class="pre" style="white-space:pre-wrap;background:#F6F7F4;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-wrap:anywhere">Betreff: Mahnung zu Rechnung [Nr.] vom [Datum]
+
+Sehr geehrte Damen und Herren,
+
+meine Rechnung [Nr.] vom [Datum] über [Betrag]&nbsp;€ ist seit dem [Fälligkeitsdatum] fällig und trotz Zahlungserinnerung vom [Datum] noch offen. Bitte zahlen Sie den Betrag bis spätestens [Datum].
+
+Seit dem [Datum] befinden Sie sich in Zahlungsverzug. Ich behalte mir vor, Verzugszinsen in Höhe von 9&nbsp;Prozentpunkten über dem Basiszinssatz sowie die Pauschale von 40&nbsp;€ nach §&nbsp;288&nbsp;Abs.&nbsp;5 BGB geltend zu machen. Geht die Zahlung nicht fristgerecht ein, beantrage ich einen gerichtlichen Mahnbescheid.
+
+Mit freundlichen Grüßen
+[Dein Name]</div>
+<p>Bei Privatkunden entfällt die 40-€-Pauschale, und die Verzugszinsen betragen 5 statt 9&nbsp;Prozentpunkte über dem Basiszinssatz. Den Satz zum Verzugsbeginn schreibst du nur hinein, wenn der Kunde wirklich schon in Verzug ist (siehe <a href="#verzug">oben</a>).</p>
+
+<h2 class="serif" id="zinsen">Verzugszinsen und 40-€-Pauschale</h2>
+<p>Ab Verzug verzinst sich deine Forderung automatisch (§&nbsp;288 BGB). Grundlage ist der <strong>Basiszinssatz</strong> der Bundesbank, der zum 1.&nbsp;Januar und 1.&nbsp;Juli neu festgelegt wird; seit 1.&nbsp;Juli&nbsp;2026 beträgt er 1,52&nbsp;%.</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Kunde</th><th>Zinssatz</th><th>Stand 2.&nbsp;Halbjahr 2026</th></tr>
+<tr><td>Unternehmen, Freiberufler, Vereine (kein Verbraucher beteiligt)</td><td>Basiszinssatz + 9&nbsp;Prozentpunkte</td><td><strong>10,52&nbsp;%</strong> pro Jahr</td></tr>
+<tr><td>Privatkunde (Verbraucher)</td><td>Basiszinssatz + 5&nbsp;Prozentpunkte</td><td><strong>6,52&nbsp;%</strong> pro Jahr</td></tr></table></div>
+<p><strong>So rechnest du:</strong> Betrag × Zinssatz × Verzugstage ÷ 365. Für 1.000&nbsp;€ und 30&nbsp;Tage Verzug gegenüber einer Firma sind das 1.000&nbsp;€ × 10,52&nbsp;% × 30 ÷ 365 = 8,65&nbsp;€. Ändert sich der Basiszinssatz während des Verzugs, rechnest du die Zeiträume getrennt.</p>
+<p>Gegenüber Firmenkunden bekommst du zusätzlich eine <strong>Pauschale von 40&nbsp;€</strong> je verspäteter Rechnung (§&nbsp;288&nbsp;Abs.&nbsp;5 BGB). Sie wird auf spätere Kosten für Anwalt oder Inkasso angerechnet. Bei Privatkunden gibt es keine Pauschale.</p>
+
+<h2 class="serif" id="kosten">Mahngebühren: Was erlaubt ist</h2>
+<ul><li>Die Mahnung, die den Verzug erst auslöst, kostet den Kunden nichts.</li>
+<li>Für weitere Mahnungen im Verzug darfst du nur deine <strong>tatsächlichen Kosten</strong> verlangen, etwa Porto und Material – nicht deine Arbeitszeit. Pauschalen von 10 oder 15&nbsp;€ pro Mahnung sind regelmäßig zu hoch.</li>
+<li>Bei Firmenkunden deckt die 40-€-Pauschale solche Kosten in der Regel ab.</li></ul>
+
+<h2 class="serif" id="mahnbescheid">Wenn gar nichts kommt: der gerichtliche Mahnbescheid</h2>
+<p>Bleibt auch die Mahnung ohne Erfolg und bestreitet der Kunde die Forderung nicht, ist das <strong>gerichtliche Mahnverfahren</strong> der übliche nächste Schritt. Du beantragst den Mahnbescheid online über <a href="https://www.online-mahnantrag.de" rel="noopener">online-mahnantrag.de</a> beim für dich zuständigen zentralen Mahngericht, ohne Anwalt und ohne mündliche Verhandlung. Die Gerichtsgebühr ist eine halbe Gebühr nach dem Gerichtskostengesetz, <strong>mindestens 38&nbsp;€</strong>; bei Forderungen bis 1.000&nbsp;€ bleibt es bei 38&nbsp;€. Du streckst sie vor, am Ende trägt sie in der Regel der Schuldner.</p>
+<p>Widerspricht der Kunde nicht, beantragst du nach Ablauf der Widerspruchsfrist einen Vollstreckungsbescheid und kannst damit vollstrecken lassen. Widerspricht er, geht es auf Antrag in ein normales Gerichtsverfahren über – spätestens dann lohnt sich rechtlicher Rat.</p>
+
+<h2 class="serif" id="verjaehrung">Verjährung: Rechnungen aus 2023 bis 31.&nbsp;Dezember sichern</h2>
+<p>Forderungen aus deinen Aufträgen verjähren in der Regel nach <strong>drei Jahren</strong> (§&nbsp;195 BGB). Die Frist beginnt erst mit dem <strong>Ende des Jahres</strong>, in dem die Forderung entstanden ist und du von Kunde und Anspruch wusstest (§&nbsp;199 BGB):</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Forderung entstanden</th><th>Verjährt mit Ablauf des</th></tr>
+<tr><td>2023</td><td><strong>31.12.2026</strong></td></tr><tr><td>2024</td><td>31.12.2027</td></tr><tr><td>2025</td><td>31.12.2028</td></tr></table></div>
+<p>Nach Ablauf darf der Kunde die Zahlung verweigern. <strong>Eine Mahnung oder Zahlungserinnerung hält die Verjährung nicht auf.</strong> Das tun zum Beispiel:</p>
+<ul><li>ein <strong>Mahnbescheid</strong> oder eine Klage (§&nbsp;204 BGB) – es genügt, wenn der Antrag spätestens am letzten Tag der Frist beim Gericht eingeht und der Bescheid danach „demnächst“ zugestellt wird (§&nbsp;167 ZPO);</li>
+<li>laufende <strong>Verhandlungen</strong> über die Forderung (§&nbsp;203 BGB);</li>
+<li>ein <strong>Anerkenntnis</strong> des Kunden, etwa eine Abschlagszahlung oder eine Bitte um Ratenzahlung – dann beginnt die Frist neu (§&nbsp;212 BGB).</li></ul>
+<p>Hast du noch offene Rechnungen aus 2023, prüfe sie jetzt: Der Antrag auf einen Mahnbescheid muss spätestens am 31.&nbsp;Dezember beim Mahngericht eingehen. Druckst du den Online-Antrag als Barcode-Formular aus, schick ihn rechtzeitig per Post ab.</p>
+
+<h2 class="serif" id="steuer">Offene Rechnungen in der EÜR und bei der Umsatzgrenze</h2>
+<p>In der <a href="euer-kleinunternehmer.html#zahlung">Einnahmen-Überschuss-Rechnung</a> zählt das Zahlungsdatum: Eine offene Rechnung ist noch keine Einnahme, du zahlst darauf also auch noch keine Einkommensteuer. Fällt die Forderung endgültig aus, gibt es entsprechend nichts abzuziehen. Auch für die <a href="kleinunternehmerregelung-grenzen.html#umsatz">Kleinunternehmergrenze</a> zählt der Umsatz erst, wenn das Geld eingeht – eine Dezember-Rechnung, die im Januar bezahlt wird, zählt fürs neue Jahr.</p>
+<p>Verzugszinsen und die 40-€-Pauschale sind <strong>Schadensersatz</strong>, keine Bezahlung einer Leistung: Darauf fällt keine Umsatzsteuer an (für Verzugszinsen ausdrücklich Abschnitt&nbsp;1.3&nbsp;Abs.&nbsp;6 UStAE). In der EÜR sind sie Betriebseinnahmen im Jahr, in dem sie eingehen.</p>
+
+<h2 class="serif" id="beispiel">Beispiel: Jonas’ Textauftrag</h2>
+<p><strong>Jonas</strong> ist freiberuflicher Texter und Kleinunternehmer: 2025 hatte er 19.600&nbsp;€ Umsatz, 2026 werden es rund 23.000&nbsp;€. Für eine Agentur (GmbH) schreibt er Website-Texte, die Agentur nimmt sie ab. Ein Zahlungsziel haben sie nicht vereinbart. Seine Rechnung über 1.500&nbsp;€ – ohne Umsatzsteuer, mit Kleinunternehmer-Hinweis – geht der Agentur am Montag, 7.&nbsp;September&nbsp;2026, per E-Mail zu.</p>
+<ul><li><strong>21. September:</strong> Jonas schickt eine freundliche Zahlungserinnerung mit Frist bis 30.&nbsp;September. Es kommt nichts.</li>
+<li><strong>8. Oktober:</strong> Spätestens jetzt ist die Agentur in Verzug – 30&nbsp;Tage nach Zugang der Rechnung sind abgelaufen. (Weil seine Erinnerung klar zur Zahlung aufforderte, kann der Verzug sogar schon ab 1.&nbsp;Oktober (nach Ablauf ihrer Frist) begonnen haben; Jonas rechnet vorsichtig ab dem 8.&nbsp;Oktober.)</li>
+<li><strong>12. Oktober:</strong> Mahnung mit Frist bis 26.&nbsp;Oktober und Hinweis auf Zinsen, Pauschale und Mahnbescheid.</li>
+<li><strong>7. Dezember:</strong> Die Agentur zahlt endlich – nach 60&nbsp;Tagen Verzug.</li></ul>
+<p>Jonas kann von der Agentur verlangen:</p>
+<div class="tblwrap"><table class="tbl sm"><tr><th>Posten und Rechnung</th><th>Betrag</th></tr>{zm_tbl}
+<tr><td><strong>Forderung insgesamt</strong></td><td style="white-space:nowrap"><strong>1.565,94&nbsp;€</strong></td></tr></table></div>
+<p>Auf die 65,94&nbsp;€ Zinsen und Pauschale fällt keine Umsatzsteuer an, und sie zählen nicht zum Umsatz für die Kleinunternehmergrenze. In der EÜR 2026 sind sie Betriebseinnahmen, wenn das Geld noch 2026 eingeht.</p>
+
+<div class="cta"><h3>Offene Rechnungen im Blick behalten</h3><p>Der <a href="rechnung.html" style="color:#fff">Rechnungs-Generator</a> für Kleinunternehmer führt dein Rechnungsbuch: Jede Rechnung bekommt automatisch den Status Offen, Überfällig oder Bezahlt, dazu die Summe der offenen Posten. Für überfällige Rechnungen erstellt die Excel-Vorlage eine fertige, freundliche Zahlungserinnerung mit neuer Frist. Verzugszinsen und Mahnverfahren berechnet sie nicht.</p><a class="btn" href="rechnung.html">Zum Rechnungs-Generator (15&nbsp;€)</a></div>
+
+<h2 class="serif" id="faq">Häufige Fragen</h2>
+<div class="faq" style="max-width:none">{faq_html(ZM_FAQ)}</div>
+
+<h2 class="serif">Quellen</h2>
+{sources([("§ 286 BGB – Verzug des Schuldners (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__286.html"),
+("§ 288 BGB – Verzugszinsen und sonstiger Verzugsschaden (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__288.html"),
+("§ 271 BGB – Leistungszeit (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__271.html"),
+("§ 195 BGB – Regelmäßige Verjährungsfrist (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__195.html"),
+("§ 199 BGB – Beginn der regelmäßigen Verjährungsfrist (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__199.html"),
+("§ 204 BGB – Hemmung der Verjährung durch Rechtsverfolgung (gesetze-im-internet.de)","https://www.gesetze-im-internet.de/bgb/__204.html"),
+("Deutsche Bundesbank: Basiszinssatz zum 1. Juli 2026 auf 1,52 %","https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-juli-2026-anpassung-auf-1-52--941386"),
+("Justiz NRW: Das gerichtliche Mahnverfahren (Kosten, mindestens 38 €)","https://www.justiz.nrw/node/2198")])}
+<p class="note">Dieser Ratgeber erklärt die allgemeine Rechtslage verständlich und ersetzt keine Rechts- oder Steuerberatung. Bei Streit über eine Forderung wende dich an eine Anwältin oder einen Anwalt, bei steuerlichen Fragen an eine Steuerberatung.</p>
+</article></div>"""
+zm_head=EXTRA_CSS+ld(article_ld("Kunde zahlt nicht: Zahlungserinnerung, Mahnung und Verzugszinsen",zm_desc,zm_url,ZM_ISO))+ld(faq_ld(ZM_FAQ))+ld(crumbs([("Solovorlagen","https://solovorlagen.de/"),("Ratgeber","https://solovorlagen.de/ratgeber.html"),("Zahlungserinnerung und Mahnung","https://solovorlagen.de/zahlungserinnerung-mahnung-selbststaendige.html")]))
+page("Kunde zahlt nicht? Zahlungserinnerung & Mahnung | Solovorlagen",zm_desc,zm_body,"zahlungserinnerung-mahnung-selbststaendige.html",zm_head)
+
 exec(open(os.path.join(HERE,"tools.py")).read())
 
 # ---------------- Ratgeber-Übersicht ----------------
@@ -1116,16 +1250,17 @@ rg_body=f"""<div class="wrap" style="padding-top:40px;padding-bottom:64px"><div 
 <a class="pcard" href="e-rechnung-kleinunternehmer.html"><div class="pbody"><h3>E-Rechnung für Kleinunternehmer: Was 2027 und 2028 gilt</h3><p>Ausstellen keine Pflicht, Empfangen schon: PDF oder XRechnung, Zeitplan bis 2028, Aufbewahrung und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="jahresende-checkliste-kleinunternehmer.html"><div class="pbody"><h3>Jahresende-Checkliste 2026 für Selbstständige und Kleinunternehmer</h3><p>Umsatzgrenze prüfen, Ausgaben vorziehen, Anschaffungen im Dezember, Vorauszahlung und welche Belege ab 2027 weg dürfen.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="regelbesteuerung-kleinunternehmer.html"><div class="pbody"><h3>Kleinunternehmergrenze überschritten: Was ab 2027 auf dich zukommt</h3><p>Stichtag, Rechnungen mit Umsatzsteuer, Preise, Voranmeldung, Vorsteuer, E-Rechnung, Checkliste und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
+<a class="pcard" href="zahlungserinnerung-mahnung-selbststaendige.html"><div class="pbody"><h3>Kunde zahlt nicht: Zahlungserinnerung, Mahnung und Verzugszinsen</h3><p>Fälligkeit, Verzug durch Mahnung oder nach 30 Tagen, Muster zum Anpassen, Verzugszinsen 2026, 40-€-Pauschale, Mahnbescheid und Verjährung.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 <a class="pcard" href="fahrtkosten-absetzen-selbststaendige.html"><div class="pbody"><h3>Fahrtkosten absetzen als Selbstständiger: Was 2026 gilt</h3><p>0,30 € je km für Kundenfahrten, 0,38 € Entfernungspauschale zur Betriebsstätte, Homeoffice, Nachweis, 50-%-Grenze und Beispiel.</p><div class="prow"><span class="more">Lesen →</span></div></div></a>
 </div>
 <h2 class="serif" id="rechner">Kostenlose Rechner</h2>
 <div class="grid2">{rc_cards}</div>
 </div></div>"""
-page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige und Kleinunternehmer: Umsatzgrenzen, Regelbesteuerung 2027, EÜR, E-Rechnung, Fahrtkosten, Steuerrücklage – plus kostenlose Rechner.",rg_body,"ratgeber.html",EXTRA_CSS)
+page("Ratgeber für Selbstständige & Kleinunternehmer | Solovorlagen","Ratgeber für Selbstständige und Kleinunternehmer: Umsatzgrenzen, Regelbesteuerung 2027, EÜR, Mahnung, Fahrtkosten, Steuerrücklage – plus kostenlose Rechner.",rg_body,"ratgeber.html",EXTRA_CSS)
 
 # ---------------- sitemap, robots, llms.txt ----------------
-urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","fahrtkosten-absetzen-selbststaendige.html","regelbesteuerung-kleinunternehmer.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
-open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{RB_ISO if u in ("regelbesteuerung-kleinunternehmer.html","ratgeber.html","kleinunternehmerregelung-grenzen.html") else FA_ISO if u=="fahrtkosten-absetzen-selbststaendige.html" else JE_ISO if u=="jahresende-checkliste-kleinunternehmer.html" else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
+urls=["","rechner.html","grenzen-check.html","rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html","kleinunternehmerregelung-grenzen.html","stundensatz-berechnen.html","steuerruecklage-berechnen.html","euer-kleinunternehmer.html","homeoffice-pauschale-selbststaendige.html","nebengewerbe-anmelden.html","e-rechnung-kleinunternehmer.html","jahresende-checkliste-kleinunternehmer.html","fahrtkosten-absetzen-selbststaendige.html","regelbesteuerung-kleinunternehmer.html","zahlungserinnerung-mahnung-selbststaendige.html","ratgeber.html","paket.html","cockpit.html","rechnung.html","stundensatz.html","fahrtenbuch.html","afa.html"]
+open(os.path.join(OUT,"sitemap.xml"),"w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>https://solovorlagen.de/{u}</loc><lastmod>{ZM_ISO if u in ("zahlungserinnerung-mahnung-selbststaendige.html","ratgeber.html","rechnungstext-kleinunternehmer.html") else RB_ISO if u in ("regelbesteuerung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else FA_ISO if u=="fahrtkosten-absetzen-selbststaendige.html" else JE_ISO if u=="jahresende-checkliste-kleinunternehmer.html" else ER_ISO if u in ("e-rechnung-kleinunternehmer.html","kleinunternehmerregelung-grenzen.html") else NG_ISO if u in ("nebengewerbe-anmelden.html","euer-kleinunternehmer.html") else HO_ISO if u=="homeoffice-pauschale-selbststaendige.html" else EU_ISO if u in ("rechnungstext-kleinunternehmer.html","gwg-rechner.html","fahrtkosten-rechner.html") else SR_ISO if u=="steuerruecklage-berechnen.html" else ISO}</lastmod></url>\n" for u in urls)+"</urlset>\n")
 open(os.path.join(OUT,"robots.txt"),"w").write("User-agent: *\nAllow: /\n\nSitemap: https://solovorlagen.de/sitemap.xml\n")
 open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 > Excel-Vorlagen und Ratgeber für Selbstständige und Kleinunternehmer in Deutschland (Stand 2026). Betreiber: Felix Merklinger-Lötzsch, Aßlar.
@@ -1141,6 +1276,7 @@ open(os.path.join(OUT,"llms.txt"),"w").write("""# Solovorlagen
 - [Jahresende-Checkliste 2026 für Kleinunternehmer](https://solovorlagen.de/jahresende-checkliste-kleinunternehmer.html): Umsatz 2026 nach vereinnahmten Entgelten prüfen (über 25.000 € → ab 1.1.2027 Regelbesteuerung, § 19 UStG; Anlagevermögen-Verkäufe zählen nicht); EÜR nach Zahlungsdatum (§ 11 EStG), Ausgaben im Dezember bezahlt = Betriebsausgabe 2026, Ausnahme 10-Tage-Regel für regelmäßig wiederkehrende Zahlungen; Anschaffungen im Dezember: GWG bis 800 € netto voll, Computer/Software voll (bei Sammelposten Computer 250,01–1.000 € netto dort), Jahr der Lieferung zählt, lineare AfA nur 1/12 (§ 7 Abs. 1 Satz 4 EStG); ESt-Vorauszahlung 10.12. (§ 37 EStG); Homeoffice 6 €/Tag max. 1.260 €, Fahrten 0,30 €/km bzw. 0,38 €; Aufbewahrung § 147 AO: Buchungsbelege 8 Jahre (ab 1.1.2027 vernichtbar: 2018 und früher), Aufzeichnungen 10 Jahre (2016 und früher), Geschäftsbriefe 6 Jahre (2020 und früher), nicht solange für Steuern mit offener Festsetzungsfrist von Bedeutung (z. B. Kaufbelege noch abgeschriebener Anlagegüter); Beispiel Fotografin 23.500 € Umsatz, Dezember-Ausgaben 1.934,33 €.
 - [Fahrtkosten absetzen als Selbstständiger 2026](https://solovorlagen.de/fahrtkosten-absetzen-selbststaendige.html): betriebliche Fahrten mit Pkw im Privatvermögen 0,30 € je gefahrenem km (Motorrad/Roller 0,20 €), kein Höchstbetrag; Wohnung–erste Betriebsstätte Entfernungspauschale 0,38 € je vollem km einfache Strecke ab km 1, einmal pro Arbeitstag (§ 4 Abs. 5 Satz 1 Nr. 6 i. V. m. § 9 EStG), Höchstbetrag 4.500 € nicht bei eigenem Pkw; häusliches Arbeitszimmer ist keine Betriebsstätte (BMF 23.12.2014) → Kundenfahrten aus dem Homeoffice 0,30 €/km; dauerhafte Tätigkeit beim Kunden kann erste Betriebsstätte sein (unbefristet oder voraussichtlich mehr als 48 Monate); Parkgebühren/Maut bei betrieblichen Fahrten zusätzlich, ÖPNV tatsächliche Kosten, Verpflegung 14 € ab mehr als 8 Stunden; Nachweis Datum/Ziel/Anlass/km; 50-%-Grenze (unter 10 % Privatvermögen, 10–50 % Wahlrecht, über 50 % Betriebsvermögen mit tatsächlichen Kosten); Beispiel Grafikdesignerin 1.470,30 € Fahrtkosten.
 - [Kleinunternehmergrenze überschritten: Regelbesteuerung ab 2027](https://solovorlagen.de/regelbesteuerung-kleinunternehmer.html): Umsatz 2026 über 25.000 € (vereinnahmt, § 19 Abs. 2 UStG) → ab 1.1.2027 Regelbesteuerung; über 100.000 € sofort; maßgeblich für die einzelne Leistung ist der Zeitpunkt der Ausführung (Abschnitt 19.7 UStAE): Leistung im Dezember 2026, Zahlung 2027 bleibt steuerfrei; Rechnungen ab 2027 mit Pflichtangaben nach § 14 Abs. 4 UStG (fortlaufende Nummer, Leistungszeitpunkt, Netto, Steuersatz, Steuerbetrag), Kleinbetragsrechnung bis 250 € (§ 33 UStDV), § 14c UStG; Preise B2B netto unverändert, Privatkunden +19 % oder weniger Netto (2.000 € brutto → 1.680,67 €); Voranmeldung bis 10. Tag nach Zeitraum, vierteljährlich/monatlich über 9.000 € Vorjahressteuer, Rhythmus mit Finanzamt klären, Dauerfristverlängerung (§ 46/47 UStDV), Ist-Versteuerung bis 800.000 € (§ 20 UStG); Vorsteuer nur für Leistungen nach dem Wechsel, § 15a-Berichtigung nur bei mehr als 1.000 € Vorsteuer (§ 44 UStDV); EÜR mit Umsatzsteuer als Einnahme/Ausgabe; E-Rechnung 2027 noch Papier/PDF bei Umsatz 2026 bis 800.000 €, ab 2028 Pflicht B2B; Rückkehr zur Kleinunternehmerregelung bei Umsatz 2027 bis 25.000 € netto (Verzicht bindet 5 Jahre); Beispiel Webdesignerin 28.400 € Umsatz 2026, Zahllast Q1 2027 1.339,50 €.
+- [Kunde zahlt nicht: Zahlungserinnerung, Mahnung und Verzugszinsen](https://solovorlagen.de/zahlungserinnerung-mahnung-selbststaendige.html): Fälligkeit sofort ohne Vereinbarung (§ 271 BGB), einseitiges Zahlungsziel nur auf der Rechnung bindet den Gläubiger, löst aber keinen Verzug ohne Mahnung aus; Verzug durch Mahnung nach Fälligkeit (bei Fristsetzung mit Fristablauf), vereinbarten Termin oder spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 Abs. 3 BGB, bei Verbrauchern nur mit Hinweis in der Rechnung); Zahlungserinnerung keine Pflicht, Muster für Erinnerung und Mahnung; Verzugszinsen § 288 BGB: Basiszinssatz 1,52 % seit 1.7.2026 → 10,52 % B2B, 6,52 % Verbraucher; 40 € Pauschale nur B2B (§ 288 Abs. 5); Mahngebühren nur tatsächliche Kosten, erste Mahnung nicht; gerichtlicher Mahnbescheid online, Gerichtsgebühr 0,5, mindestens 38 €; Verjährung 3 Jahre ab Jahresende (§§ 195, 199 BGB) → Forderungen aus 2023 verjähren mit Ablauf 31.12.2026, Mahnung hemmt nicht, Mahnbescheid schon, wenn der Antrag bis 31.12. beim Mahngericht eingeht (§ 204 BGB, § 167 ZPO); offene Rechnungen in der EÜR keine Einnahme; Verzugszinsen/Pauschale ohne Umsatzsteuer (Schadensersatz), Betriebseinnahme bei Zufluss; Beispiel Texter 1.500 € + 25,94 € Zinsen (60 Tage) + 40 € = 1.565,94 €.
 
 ## Werkzeuge
 - [Umsatzgrenzen-Check 2026](https://solovorlagen.de/grenzen-check.html): kostenloser Online-Rechner zur Kleinunternehmergrenze.
